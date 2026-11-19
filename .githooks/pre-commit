@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+./pack.sh pw-all refresh >/dev/null 2>/dev/null
+
+if ! git diff --quiet -- pack.toml '**index.toml'; then
+    echo "pre-commit: packwiz indexes were stale and got refreshed, review and stage them" >&2
+    git diff --stat -- pack.toml '**index.toml' >&2
+    exit 1
+fi

@@ -1,22 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".vscode/tasks.json"
-hash = "748cebfb1b3c432f11679a8918e910883a9b26a8789d212781c8b3218bbf211c"
-
-[[files]]
-file = "Mods for 1.21.1 - Scratchpad.csv"
-hash = "6d9bad4d36b69f3553ed355e4ae5b4393f3c3e132386aeba6cc999e0be1f7d40"
-
-[[files]]
-file = "README.md"
-hash = "5ca9201b22d2e9855adca1253d11bccb6f93b9d39686a7742c2a14f1ce4dc7a4"
-
-[[files]]
-file = "import.sh"
-hash = "b6a13b3976963caf78017c6829b365d494becdb17d7a9e0a35e22928a52a315e"
-
-[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "82a03261a6006cda13232610752623abf41552203e26309f4e899de8ad87ace4"
 metafile = true
@@ -94,6 +78,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]

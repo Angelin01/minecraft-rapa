@@ -2,3 +2,4 @@ dist/
 overlays/
 pack.sh
 README.md
+.githooks/

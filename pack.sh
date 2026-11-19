@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+self=$(readlink -f "$0")
+cd "$(dirname "$self")"
 
-cd "$(dirname "$(readlink -f "$0")")"
-self=$(realpath "$0")
+base=dist/.base
 
 help() {
     cat <<EOF
@@ -12,28 +13,64 @@ usage: ${0##*/} <command>
   build-all             build lite, full and dev
   dev                   build full+dev, serve it, rebuild on changes
   clean                 remove dist/
-  pw <overlay> <args>   run packwiz inside an overlay
+  pw <overlay> <args>   run packwiz inside an overlay ("lite" is the root)
+  pw-all <args>         run packwiz in every overlay, then the root
 EOF
 }
 
+overlay_dir() {
+    if [ -d "overlays/$1" ]; then
+        echo "overlays/$1"
+    elif [ "$1" = lite ]; then
+        echo .
+    else
+        echo "unknown overlay: $1" >&2
+        exit 1
+    fi
+}
+
+warn_shadowed() {
+    local dir=$1 f
+    if [ "$dir" = . ]; then
+        return
+    fi
+    (cd "$dir" && find . -name '*.pw.toml') | while read -r f; do
+        f=${f#./}
+        if [ -e "$f" ]; then
+            echo "warning: $dir/$f shadows base $f" >&2
+        fi
+    done
+}
+
+validate_overlays() {
+    local o
+    for o in "$@"; do
+        overlay_dir "$o" >/dev/null
+    done
+}
+
 prepare() {
-    mkdir -p dist/base
-    find dist/base -mindepth 1 -delete
+    mkdir -p "$base"
+    find "$base" -mindepth 1 -delete
     git ls-files -z --cached --others --exclude-standard \
-        | grep -zv '^overlays/' | xargs -0 cp --parents -t dist/base
+        | grep -zv '^overlays/' | xargs -0 cp --parents -t "$base"
 }
 
 build() {
-    local name=${!#}
+    local name=${!#} o dir
+
+    validate_overlays "$@"
 
     mkdir -p "dist/$name"
     find "dist/$name" -mindepth 1 -delete
-    cp -r dist/base/. "dist/$name/"
+    cp -r "$base/." "dist/$name/"
 
     for o in "$@"; do
-        if [ -d "overlays/$o" ]; then
-            rsync -a --exclude=/pack.toml --exclude=/index.toml "overlays/$o/" "dist/$name/"
+        dir=$(overlay_dir "$o")
+        if [ "$dir" = . ]; then
+            continue
         fi
+        rsync -a --exclude=/pack.toml --exclude=/index.toml "$dir/" "dist/$name/"
     done
 
     sed -i -E "s/^(name = \".*)\"$/\1 ($name)\"/" "dist/$name/pack.toml"
@@ -41,11 +78,16 @@ build() {
 }
 
 cmd=${1:-empty}
-shift || true
+if [ $# -gt 0 ]; then
+    shift
+fi
 
 case "$cmd" in
     build)
-        [ $# -gt 0 ] || { help; exit 1; }
+        if [ $# -eq 0 ]; then
+            help
+            exit 1
+        fi
         prepare
         build "$@"
         ;;
@@ -67,8 +109,16 @@ case "$cmd" in
         rm -rf dist
         ;;
     pw)
-        o=${1:?overlay}; shift
-        (cd "overlays/$o" && packwiz "$@")
+        dir=$(overlay_dir "${1:?overlay}"); shift
+        (cd "$dir" && packwiz "$@")
+        warn_shadowed "$dir"
+        ;;
+    pw-all)
+        for dir in overlays/*/ .; do
+            echo ">> $dir" >&2
+            (cd "$dir" && packwiz "$@")
+            warn_shadowed "${dir%/}"
+        done
         ;;
     help|-h|--help)
         help
