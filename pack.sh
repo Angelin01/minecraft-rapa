@@ -15,7 +15,28 @@ usage: ${0##*/} <command>
   clean                 remove dist/
   pw <overlay> <args>   run packwiz inside an overlay ("lite" is the root)
   pw-all <args>         run packwiz in every overlay, then the root
+  add <overlay> <source> <args>
+                        packwiz <source> add into an overlay, resolving
+                        dependencies against the base (e.g. add dev mr probejs)
 EOF
+}
+
+pw_all_root_last() {
+    local dir
+    for dir in overlays/*/ .; do
+        echo ">> $dir" >&2
+        (cd "$dir" && packwiz "$@")
+        warn_shadowed "${dir%/}"
+    done
+}
+
+add_resolving_deps_against_base() {
+    local dir source
+    dir=$(overlay_dir "${1:?overlay}")
+    source=${2:?source}
+    shift 2
+    packwiz "$source" add "$@" --meta-folder-base "$dir"
+    pw_all_root_last refresh
 }
 
 overlay_dir() {
@@ -114,11 +135,10 @@ case "$cmd" in
         warn_shadowed "$dir"
         ;;
     pw-all)
-        for dir in overlays/*/ .; do
-            echo ">> $dir" >&2
-            (cd "$dir" && packwiz "$@")
-            warn_shadowed "${dir%/}"
-        done
+        pw_all_root_last "$@"
+        ;;
+    add)
+        add_resolving_deps_against_base "$@"
         ;;
     help|-h|--help)
         help
