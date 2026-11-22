@@ -3,3 +3,4 @@ overlays/
 pack.sh
 README.md
 .githooks/
+*.sh

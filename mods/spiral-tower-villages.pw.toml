@@ -1,0 +1,13 @@
+name = "Lios Spiral Tower Villages"
+filename = "spiral_tower_village-0.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/axDrRQEw/versions/mPaZ19ar/spiral_tower_village-0.0.4.jar"
+hash-format = "sha512"
+hash = "6cce1881a226aa63243928a0399cd4fd1937f059c49439b957eab183946df41500b33062a233f0e63994f5e5500b5e757313a8f4b178763622dc75a66890be6b"
+
+[update]
+[update.modrinth]
+mod-id = "axDrRQEw"
+version = "mPaZ19ar"

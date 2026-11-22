@@ -1,0 +1,13 @@
+name = "Just Enough Structures"
+filename = "JustEnoughStructures-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FLDP7V2S/versions/kFC4gc6W/JustEnoughStructures-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "2e35e939864ce7345d87967bd8e8354708d581168e862753655ddbb1195d0fc79b0df9457ca023c73e3e0fe0fb1b32070eb100a20ed1604a23b3f8e8bd738bf9"
+
+[update]
+[update.modrinth]
+mod-id = "FLDP7V2S"
+version = "kFC4gc6W"
