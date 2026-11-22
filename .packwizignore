@@ -4,3 +4,4 @@ pack.sh
 README.md
 .githooks/
 *.sh
+*.disabled

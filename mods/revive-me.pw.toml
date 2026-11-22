@@ -1,0 +1,13 @@
+name = "Revive Me! - Player Revival Mod"
+filename = "revive_me-1.21.1-5.10.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e1Ub5iPm/versions/74n5hZyb/revive_me-1.21.1-5.10.2.jar"
+hash-format = "sha512"
+hash = "a13be745c53324dea06e5ce30df0c655ecb07b19d0dd288923c19bddac4e6fe03dfcd20e805cac41d28435cddbccb3862be3513acf3c7b0838e9e1be080c5147"
+
+[update]
+[update.modrinth]
+mod-id = "e1Ub5iPm"
+version = "74n5hZyb"

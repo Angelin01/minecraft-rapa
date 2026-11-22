@@ -1,0 +1,13 @@
+name = "Ping"
+filename = "Ping-neoforge-1.21.1-1.12.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "630bd230b2d3d96a33053e3dc775e3c83dab2372"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7334897
+project-id = 222967

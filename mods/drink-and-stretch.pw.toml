@@ -1,0 +1,13 @@
+name = "Drink and Stretch"
+filename = "drinkandstretch-neoforge-1.21.1-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/v6aXir3X/versions/B7mmpgiw/drinkandstretch-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "9f9a3b8dc6db1f4d7554c67c2f830826e593206431d3db7d18ca604ae8714bc1a139892fca0bd071659c232b6666605100875ad77867819febea85fb9713973f"
+
+[update]
+[update.modrinth]
+mod-id = "v6aXir3X"
+version = "B7mmpgiw"
