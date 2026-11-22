@@ -1,0 +1,13 @@
+name = "Beacon & Conduit Tweaks"
+filename = "beacon-conduit-tweaks-neoforge-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9890c29149450daabaa66a608ce922a8d8c2118c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5984214
+project-id = 1082021

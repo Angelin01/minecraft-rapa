@@ -1,0 +1,13 @@
+name = "Regrowth"
+filename = "neo21.1_regrowth_CC-21.34.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a91eaae31862f7dac784658116ef0730a87562c7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7442751
+project-id = 381597

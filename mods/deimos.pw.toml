@@ -1,0 +1,13 @@
+name = "Deimos"
+filename = "deimos-1.21.1-neoforge-2.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/N3YOb3xt/deimos-1.21.1-neoforge-2.8.jar"
+hash-format = "sha512"
+hash = "91da94cf88e77695ff2724bb109f69a0ef3672376eeafd052cab8a4898a03748d3b468a48354f06595a4a8f798eeb05c27f8048064124632ba983bea0bce06b9"
+
+[update]
+[update.modrinth]
+mod-id = "WQaxNzFg"
+version = "N3YOb3xt"
