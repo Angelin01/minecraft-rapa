@@ -6,8 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "30177ad279b3b48ad4ce15c9c1db10e26e272a3306c989cd1310e365e00f5ace"
+hash = "635074796c2a33dd26973c8e4b480cb109440ae27a11a621adf4f63d42c66eef"
 
 [versions]
 minecraft = "1.21.1"
 neoforge = "21.1.266"
+
+[options]
+acceptable-game-versions = ["1.21"]

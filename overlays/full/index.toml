@@ -1,6 +1,25 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/ambient-environment.pw.toml"
+hash = "92a2077fb3d27df20550d579d14c43b1feaa605796b217efb7a9d4bdd727f3bf"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml.disabled"
+hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
+
+[[files]]
+file = "mods/dynamiccrosshair.pw.toml"
+hash = "7b3399022db97d5e219bd3d8d8a4d489e1357cb3cf71a41ce8f3946089441fa1"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "c875585a3269432ba23b379665cb287bd88517c7dbc1a22d0b5df9294f0a2ba4"
 metafile = true
@@ -11,6 +30,46 @@ hash = "ed1b9c3018ec4e6afbaafd1544138a4f11bc211683ecf9c5d28b42553f60e8c7"
 metafile = true
 
 [[files]]
+file = "mods/living-horizon.pw.toml"
+hash = "344c8c374aea139c08dd91f559bbc69a49205ad14918b219aee8ec5edfc1c965"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "5a91a3d12946bd88686920cfaa7fb202c5f0c4bb034e39a280b2f1657e9630e6"
+metafile = true
+
+[[files]]
+file = "mods/shoulder-surfing-reloaded.pw.toml"
+hash = "6ae1f2a68ba812e45f92f980a4e3d6310d48b7c1375f51ff74adc3f5d60cde5e"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "6a489b37b949921beffb24adb91d6f572c4ee82668b7dc15b8aaedd767476aad"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fusion-block-transitions.pw.toml"
+hash = "dc24793f3b72da944c85349a0453888cc18bc1e5dccb5ffff51b3a00405bbdf3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fusion-connected-blocks.pw.toml"
+hash = "45868bc29614051d4542009cb64808751b21202d58bccd02360b2483ff4d1eff"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fusion-connected-glass.pw.toml"
+hash = "05c0d33b41ca1a90afae7c2ff5ef43f5c9955efbc0fe1b5bef3bc5e59c98d2ce"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fusion-stacking-items.pw.toml"
+hash = "5e0eb43ed1298b1131819c2a8caa274435d664a9e0a816c1216d445ad68c04d1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-enhanced-vanilla.pw.toml"
+hash = "eadf57846a8115fd26fa6065977cf0c1bfb8b6b684444235cd060baf60226bd8"
 metafile = true
