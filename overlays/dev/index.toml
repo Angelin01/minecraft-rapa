@@ -1,9 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/just-enough-structures.pw.toml"
+file = "mods/just-enough-structures.pw.toml.disabled"
 hash = "9b746ca2d5b5410e041312a49f6b67e0d3f7a7eacf6864833dc97991e3fb5926"
-metafile = true
 
 [[files]]
 file = "mods/probejs.pw.toml"
