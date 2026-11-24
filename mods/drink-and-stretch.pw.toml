@@ -2,6 +2,10 @@ name = "Drink and Stretch"
 filename = "drinkandstretch-neoforge-1.21.1-1.0.1.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+
 [download]
 url = "https://cdn.modrinth.com/data/v6aXir3X/versions/B7mmpgiw/drinkandstretch-neoforge-1.21.1-1.0.1.jar"
 hash-format = "sha512"

@@ -2,6 +2,10 @@ name = "First-person Model"
 filename = "firstperson-neoforge-2.7.3-mc1.21.1.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+
 [download]
 url = "https://cdn.modrinth.com/data/H5XMjpHi/versions/eaj8cYpD/firstperson-neoforge-2.7.3-mc1.21.1.jar"
 hash-format = "sha512"

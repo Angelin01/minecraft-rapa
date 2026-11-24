@@ -2,6 +2,10 @@ name = "Cubes Without Borders"
 filename = "cwb-5.0.0+1.21.0.neoforge.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+
 [download]
 url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/fmf8ZA2N/cwb-5.0.0%2B1.21.0.neoforge.jar"
 hash-format = "sha512"
