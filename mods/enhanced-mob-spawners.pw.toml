@@ -1,0 +1,13 @@
+name = "Enhanced Mob Spawners"
+filename = "spawnermod-1.21.1-1.2.8+Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0e6e77573a7e14a424a603c2412350728fbd07ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5670867
+project-id = 321663

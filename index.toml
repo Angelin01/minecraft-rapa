@@ -5143,6 +5143,11 @@ hash = "b8837889b804dacb837572fcf16032cd531b5814e1817ed0d6a35523cc9c5d86"
 metafile = true
 
 [[files]]
+file = "mods/braziliandelight.pw.toml"
+hash = "7b2e94f22bb74e638d4d62d72cc0d25c03c66174a8cdcf882929360f59f9c0e0"
+metafile = true
+
+[[files]]
 file = "mods/building-wands.pw.toml"
 hash = "98de570e4873e332455e5526ed5b62779cdb23c217efac51ad864ae510861456"
 metafile = true
@@ -5448,6 +5453,11 @@ hash = "43e084efa5f7f4d41eb1c27c998029cf79d403549c8721e7621f650558f94c6e"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-mob-spawners.pw.toml"
+hash = "c4d0b07c93f9260ab8c3fe3764fa0a78a5d1f2c411a6dbe4c61390ba81fd670c"
+metafile = true
+
+[[files]]
 file = "mods/equipment-compare.pw.toml"
 hash = "43279223cb39ac43f55d037f24b06f78bd8258903dac80bd1db547f25124232a"
 metafile = true
@@ -5470,6 +5480,11 @@ metafile = true
 [[files]]
 file = "mods/extra-mod-integrations.pw.toml"
 hash = "1c516c3cdedc1a2b6bdd4d7ab12469142d5ee9dadc03e815be3f2a04b95f7135"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "7d61ad815f97afb27f7e97475e80376aa19fecf25a1b04a500a4c3a6e5055973"
 metafile = true
 
 [[files]]
@@ -5543,6 +5558,11 @@ hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
 metafile = true
 
 [[files]]
+file = "mods/golemsarefriends.pw.toml"
+hash = "ee2a1787a14e5e0e748b8801daede1722c4bf01d99582541c3ea603ed0e429ba"
+metafile = true
+
+[[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
@@ -5580,6 +5600,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
 hash = "a46a4220e4d467208a042ccd05cc8c2908733f02da6f5ecd532ab4cb2ed72909"
+metafile = true
+
+[[files]]
+file = "mods/immersivethunder.pw.toml"
+hash = "ebf8d50e6f4302cef6addcded11b9d219e789663684235f3e8393c6b55596980"
 metafile = true
 
 [[files]]
@@ -5648,6 +5673,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/loadingscreentips.pw.toml"
+hash = "9590c09bf2e4f0614bf79123d138d48f300cc4a904946653f15405fe5090f171"
+metafile = true
+
+[[files]]
 file = "mods/loot-integrations-better-archeology.pw.toml"
 hash = "ee8794f8df9e7d5f033bcc8a9531fc47ef3088e709ececf4f6fc65dab7ac3c0c"
 metafile = true
@@ -5670,6 +5700,11 @@ metafile = true
 [[files]]
 file = "mods/loot-integrations.pw.toml"
 hash = "bb7fdcba7059fac083d4b8f74cfc2f6d5893a19465709424b545cc5982f995b6"
+metafile = true
+
+[[files]]
+file = "mods/map-atlases-forge.pw.toml"
+hash = "c98e695c374225aa0dd4c62ce5824824bcfa64d201630cbc9a8bd8c6eb5c2c16"
 metafile = true
 
 [[files]]
@@ -5889,7 +5924,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "6aba148930aeb000292b8862990ab4515ea033554b67b44dd3e59f16ef244778"
+hash = "6741d44ca22aa760867e35817cd95df5c551032c7bac44387e49dedbf8e09e5d"
 metafile = true
 
 [[files]]
@@ -5908,6 +5943,11 @@ hash = "919deaa10fc414f61ffe85af18100cbd169e1535b6a822eddb18ed19b5cbacf2"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "b3b444ca79a5786d5c7589a7119fcf4c3e4cf73c70860c17acb63c88fc06749a"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
@@ -5920,6 +5960,11 @@ metafile = true
 [[files]]
 file = "mods/sky-villages-forge.pw.toml"
 hash = "49293cb0b33f4acd9b12a1ea953532821d001040f5f5010a4de7b5c461d1214c"
+metafile = true
+
+[[files]]
+file = "mods/smooth-swapping.pw.toml"
+hash = "c29444a15935e622aaf6a8849cbed78095c1f9328315383a382859b3872d97ee"
 metafile = true
 
 [[files]]
