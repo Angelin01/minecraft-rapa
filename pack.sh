@@ -21,6 +21,12 @@ usage: ${0##*/} <command>
 EOF
 }
 
+lock() {
+    mkdir -p dist
+    exec 9>dist/.lock
+    flock 9
+}
+
 pw_all_root_last() {
     local dir
     for dir in overlays/*/ .; do
@@ -119,12 +125,14 @@ case "$cmd" in
         build full dev
         ;;
     dev)
+        lock
         prepare
         build full dev
         (cd dist/dev && exec packwiz serve) &
         serve=$!
-        trap 'kill $serve' EXIT
-        watchexec --ignore dist --ignore .git -- "$self" build full dev
+        watchexec --ignore dist --ignore .git --ignore instance -- "$self" build full dev &
+        trap 'kill $serve $!' EXIT
+        wait
         ;;
     clean)
         rm -rf dist
