@@ -5989,7 +5989,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "7057a8fcbb32c95ec56cbc3b185d8d9f66b4608f63780fbb06209b4d569ed8a3"
 metafile = true
 
 [[files]]
@@ -6035,6 +6035,11 @@ metafile = true
 [[files]]
 file = "mods/srdp.pw.toml"
 hash = "c40cd6e94191418cc6f334ffc37d55f09064ab19623ea119b2e74c9688d82109"
+metafile = true
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
 metafile = true
 
 [[files]]
