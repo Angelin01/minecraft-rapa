@@ -1,7 +1,7 @@
 {
   "general": {
     "engines": 0,
-    "volume": 1,
+    "volume": 0.8,
     "useSoundMasterSource": false,
     "scanStepAmount": 100,
     "playSoundWithOffset": true
@@ -217,10 +217,10 @@
         "cricket_night": 1
       }
     },
-    "cave": 1,
-    "suspense": 1,
-    "weather": 1,
-    "wind": 1
+    "cave": 0.8,
+    "suspense": 0.8,
+    "weather": 0.8,
+    "wind": 0.2
   },
   "fade-volume": 0.005,
   "fade-pitch": 0.005,
