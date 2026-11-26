@@ -1,6 +1,6 @@
 {
-  "default_spawner_range": 52,
-  "default_spawner_range_enabled": 0,
+  "default_spawner_range": 32,
+  "default_spawner_range_enabled": 1,
   "disable_count": 0,
   "disable_egg_removal_from_spawner": 0,
   "disable_range": 0,
@@ -10,7 +10,7 @@
   "display_item_id_from_right_click_in_log": 0,
   "limited_spawns_amount": 32,
   "limited_spawns_enabled": 0,
-  "monster_egg_drop_chance": 4,
+  "monster_egg_drop_chance": 0,
   "monster_egg_only_drop_when_killed_by_player": 0,
   "spawner_hardness": 5,
   "item_id_blacklist": [],
