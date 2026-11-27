@@ -97,7 +97,16 @@ prepare() {
     mkdir -p "$base"
     find "$base" -mindepth 1 -delete
     git ls-files -z --cached --others --exclude-standard \
-        | grep -zv '^overlays/' | xargs -0 cp --parents -t "$base"
+        | grep -zv '^overlays/' | existing_only | xargs -0 cp --parents -t "$base"
+}
+
+existing_only() {
+    local f
+    while IFS= read -r -d '' f; do
+        if [ -e "$f" ]; then
+            printf '%s\0' "$f"
+        fi
+    done
 }
 
 build() {
