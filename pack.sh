@@ -11,7 +11,8 @@ help() {
 usage: ${0##*/} <command>
   build <overlay...>    build one variant, named after the last overlay
   build-all             build lite, full and dev
-  dev                   build full+dev, serve it, rebuild on changes
+  dev [overlay...]      build overlays (default: full dev), serve it,
+                        rebuild on changes
   clean                 remove dist/
   pw <overlay> <args>   run packwiz inside an overlay ("lite" is the root)
   pw-all <args>         run packwiz in every overlay, then the root
@@ -21,10 +22,26 @@ usage: ${0##*/} <command>
 EOF
 }
 
-lock() {
+lock_dev() {
     mkdir -p dist
     exec 9>dist/.lock
-    flock 9
+    if ! flock -n 9; then
+        echo "dev is already running" >&2
+        exit 1
+    fi
+}
+
+lock_dist() {
+    mkdir -p dist
+    exec 8>dist/.build.lock
+    if ! flock -n 8; then
+        echo "waiting for another build to finish..." >&2
+        flock 8
+    fi
+}
+
+unlock_dist() {
+    exec 8>&-
 }
 
 pw_all_root_last() {
@@ -115,27 +132,35 @@ case "$cmd" in
             help
             exit 1
         fi
+        lock_dist
         prepare
         build "$@"
         ;;
     build-all)
+        lock_dist
         prepare
         build lite
         build full
         build full dev
         ;;
     dev)
-        lock
+        lock_dev
+        if [ $# -eq 0 ]; then
+            set -- full dev
+        fi
+        lock_dist
         prepare
-        build full dev
-        (cd dist/dev && exec packwiz serve) &
+        build "$@"
+        unlock_dist
+        (cd "dist/${!#}" && exec packwiz serve) &
         serve=$!
-        watchexec --ignore dist --ignore .git --ignore instance -- "$self" build full dev &
+        watchexec --ignore dist --ignore .git --ignore instance -- "$self" build "$@" &
         trap 'kill $serve $!' EXIT
         wait
         ;;
     clean)
-        rm -rf dist
+        lock_dist
+        find dist -mindepth 1 ! -name '*.lock' -delete
         ;;
     pw)
         dir=$(overlay_dir "${1:?overlay}"); shift

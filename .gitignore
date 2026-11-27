@@ -1,3 +1,8 @@
 .vscode/
 dist/
 instance
+
+# ProbeJS output
+.probe/
+jsconfig.json
+kubejs/package.json
