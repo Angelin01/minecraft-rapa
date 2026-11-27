@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "AGENTS.md"
-hash = "cc39d3daf49a2370a8cc16b9ec17abb3baa043c20105f693e0a05e5b9254b286"
+hash = "2d1978afe2db45e1520312d85038f64ea1236cf000463b542e2c2ea7dcb70b39"
 
 [[files]]
 file = "CLAUDE.md"
@@ -10,7 +10,11 @@ hash = "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
 
 [[files]]
 file = "agent/mc"
-hash = "4d882f0ea84402658c239a507a054894fd87a1b35c6cfe7b50d6630e876c08e5"
+hash = "49c1d096d5673915bf1c1d4f5c9b82d142324e3c04284f5c5629375f64f4b55d"
+
+[[files]]
+file = "config/betterdays-common.toml"
+hash = "a7693129427283db32ab9fd1351da38799e24082cb15161c1493078a3ddae9a4"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -112,13 +116,13 @@ hash = "fd8aa128c3ae55cc992c335c14bafe64f7d7e8bb4a2b85bc0abf380ccdfcee50"
 metafile = true
 
 [[files]]
-file = "mods/bedtime.pw.toml"
-hash = "14cca774ebedbbc17cb213c7b394733a0d3f442c9d0f4947a9d8b9754d3c0cbc"
+file = "mods/better-archeology.pw.toml"
+hash = "ddebe944d10b4a129d4fe780f15fa98dcccfabddda76d029307d8e1a8c318104"
 metafile = true
 
 [[files]]
-file = "mods/better-archeology.pw.toml"
-hash = "ddebe944d10b4a129d4fe780f15fa98dcccfabddda76d029307d8e1a8c318104"
+file = "mods/betterdays.pw.toml"
+hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
 
 [[files]]
@@ -224,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "9d9802c9b8af95c7e98356371cad12a2d87b4609c7bafe36c63352e7d448b58c"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
 metafile = true
 
 [[files]]
