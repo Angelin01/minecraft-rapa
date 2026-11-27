@@ -4,7 +4,7 @@
 	#MINUTES: Uses daySpeedMinutes and nightSpeedMinutes settings.
 	#REALTIME: Sets day and night to 12 real-world hours each.
 	#Allowed Values: RATIO, MINUTES, REALTIME
-	speedMethod = "RATIO"
+	speedMethod = "MINUTES"
 	#The speed at which time passes during the day.
 	#Day is defined as any time between dayStart (see below) and nightStart (see below) the next day.
 	#This is the RATIO of time passing relative to vanilla.
@@ -22,13 +22,13 @@
 	#This setting defines the length of the day in real-world minutes.
 	#Vanilla length: 10.0 minutes
 	#Range: 0.1 ~ 10000.0
-	daySpeedMinutes = 10.0
+	daySpeedMinutes = 20.0
 	#An alternative way to set night speed. This setting is mutually exclusive with nightSpeed.
 	#If both are set, speedMethod (see above) determines which setting is used.
 	#This setting defines the length of the night in real-world minutes.
 	#Vanilla length: 10.0 minutes
 	#Range: 0.1 ~ 10000.0
-	nightSpeedMinutes = 10.0
+	nightSpeedMinutes = 20.0
 	#The time to start day. This is configurable within the time the sun appears and day starts.
 	#Default: 23500
 	#Range: 22300.0 ~ 24000.0
@@ -69,10 +69,10 @@
 		#Note: On NeoForge 1.21.1+ this is already handled by the platform. SLEEPING will still work as intended.
 		#This effect has a minimum randomTickSpeed of 1 if time speed is less than 1.0.
 		#Allowed Values: NEVER, ALWAYS, SLEEPING
-		randomTickEffect = "NEVER"
+		randomTickEffect = "SLEEPING"
 		#The base random tick speed used by the randomTickEffect time effect.
 		#Range: > 0
-		baseRandomTickSpeed = 3
+		baseRandomTickSpeed = 2
 		#When applied, this effect progresses potion effects to match the rate of the current time-speed.
 		#This effect does not apply if time speed is 1.0 or less.
 		#THIS MAY HAVE A NEGATIVE IMPACT ON PERFORMANCE IN SERVERS WITH MANY PLAYERS.
@@ -120,7 +120,7 @@
 	#Credit to Dino Dini for the function: https://dinodini.wordpress.com/2010/04/05/normalized-tunable-sigmoid-functions/
 	#Credit to SmoothSleep for the idea: https://www.spigotmc.org/resources/smoothsleep.32043/
 	#Range: 0.0 ~ 1.0
-	sleepSpeedCurve = 0.3
+	sleepSpeedCurve = 0.1
 	#Set to 'true' for the weather to clear when players wake up in the morning as it does in vanilla.
 	#Set to 'false' to force weather to pass naturally. Adds realism when accelerateWeather is enabled.
 	#Note: This setting is ignored if game rule doWeatherCycle is false.
@@ -134,7 +134,7 @@
 	#A value of 1 means all players must be sleeping, 0.5 means half the players must be sleeping, etc.
 	#A value of 0 effectively disables this feature.
 	#Range: 0.0 ~ 1.0
-	ratioPlayersForSleep = 0.0
+	ratioPlayersForSleep = 0.3
 
 	#This section defines settings for notification messages.
 	#All messages support Minecraft formatting codes (https://minecraft.wiki/w/Formatting_codes).

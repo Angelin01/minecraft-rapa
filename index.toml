@@ -14,7 +14,7 @@ hash = "49c1d096d5673915bf1c1d4f5c9b82d142324e3c04284f5c5629375f64f4b55d"
 
 [[files]]
 file = "config/betterdays-common.toml"
-hash = "a7693129427283db32ab9fd1351da38799e24082cb15161c1493078a3ddae9a4"
+hash = "d62e7a410c4b69a23e81c4c4f1b6b1786ca968326fdfef1d06ab1322a157b9bc"
 
 [[files]]
 file = "config/fallingtree.json"
