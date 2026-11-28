@@ -5,8 +5,32 @@ file = "config/ambientsounds-client.json"
 hash = "e99ab5c27f616381d5eaccaafc470d6671d291f14fcd5429de404e2f746ab5d5"
 
 [[files]]
+file = "config/firstperson.json"
+hash = "cb3ae019112a4b8b5e171604ce6f8a3cbf1990df5589b691443995b30ea58839"
+
+[[files]]
 file = "config/livinghorizon.json"
 hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
+
+[[files]]
+file = "config/subtle_effects/blocks.toml"
+hash = "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7"
+
+[[files]]
+file = "config/subtle_effects/entities.toml"
+hash = "16daa2fc00e7fc3bcdca9f044e9d6683b30022810f67c8be5e4bceaa0592ba74"
+
+[[files]]
+file = "config/subtle_effects/environment.toml"
+hash = "40d29e8114daf50be17c36c583fe2d3ad27e2a1427cea54987b5ec230e6a508c"
+
+[[files]]
+file = "config/subtle_effects/general.toml"
+hash = "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f"
+
+[[files]]
+file = "config/subtle_effects/items.toml"
+hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
 
 [[files]]
 file = "mods/ambient-environment.pw.toml"

@@ -80,7 +80,7 @@ spawnableBlocks = [
     "minecraft:pink_petals",
     "minecraft:flowering_azalea"
 ]
-defaultDensity = 3
+defaultDensity = 2
 ignoredSeasons = "DEFAULT"
 fireflyType = "ORIGINAL"
 fireflySoundVolume = 1.0
@@ -98,8 +98,8 @@ waterfallUpdateFrequency = 40
 randomizeWaterfallParticleRotation = true
 mediumWaterfallParticleDensity = 0.75
 mediumWaterfallHeightThreshold = 6
-forceSpawnMediumWaterfallParticles = true
+forceSpawnMediumWaterfallParticles = false
 largeWaterfallsEnabled = true
 largeWaterfallParticleDensity = 0.75
 largeWaterfallHeightThreshold = 10
-forceSpawnLargeWaterfallParticles = true
+forceSpawnLargeWaterfallParticles = false

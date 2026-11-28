@@ -13,6 +13,14 @@ file = "agent/mc"
 hash = "49c1d096d5673915bf1c1d4f5c9b82d142324e3c04284f5c5629375f64f4b55d"
 
 [[files]]
+file = "config/aether-startup.toml"
+hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
+
+[[files]]
+file = "config/beacon-conduit-tweaks.json5"
+hash = "9483f9668fa2bebd4649ddc336d266af4b6d7f25ef3ea59bc835e4ce191bd43c"
+
+[[files]]
 file = "config/betterdays-common.toml"
 hash = "d62e7a410c4b69a23e81c4c4f1b6b1786ca968326fdfef1d06ab1322a157b9bc"
 
@@ -33,12 +41,36 @@ file = "config/quark-common.toml"
 hash = "abc3661cbe04d216d523436e10e59ba8f1394b80bf3304695a63f466d78fab79"
 
 [[files]]
+file = "config/shouldersurfing-client.toml"
+hash = "ce63375562c364c2bfe36a8db602c99af77b1c6b19ae7486dd9412c195f389e1"
+
+[[files]]
 file = "config/smoothswapping.json"
 hash = "f990f62a3f3fe1dfe1f9382218930bb725391313b557e4e660611912281586f2"
 
 [[files]]
 file = "config/spawnermod.json"
 hash = "94fb6ce899b801534d7eb77bcc91e6f5d7cde1443c79ec466819f18a18775466"
+
+[[files]]
+file = "config/subtle_effects/blocks.toml"
+hash = "f8d5de91ca48ec36bd7a6ee42ab2ee9498325775a6d07e80ad4ede9759b1709c"
+
+[[files]]
+file = "config/subtle_effects/entities.toml"
+hash = "b3ad81161139991aa9285633c1d3293a8cc9bbf5216d351c08df64deafb509f7"
+
+[[files]]
+file = "config/subtle_effects/environment.toml"
+hash = "5b9ce5e63b170ef8aa3a1d0a8b548a63c21d90677b4b874e4cd3c6972ca2f2ed"
+
+[[files]]
+file = "config/subtle_effects/general.toml"
+hash = "0c47c3b80058e35130a3637bba0ef205b3ef9f2fac7d574960109d2d46749960"
+
+[[files]]
+file = "config/subtle_effects/items.toml"
+hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -153,11 +185,6 @@ metafile = true
 [[files]]
 file = "mods/building-wands.pw.toml"
 hash = "98de570e4873e332455e5526ed5b62779cdb23c217efac51ad864ae510861456"
-metafile = true
-
-[[files]]
-file = "mods/bulletin-board.pw.toml"
-hash = "fd8055bdd3191880f63f6a2cfba1284622989e20e0fdce8ac54b2da34df3ab9f"
 metafile = true
 
 [[files]]
@@ -363,11 +390,6 @@ metafile = true
 [[files]]
 file = "mods/diagonal-fences.pw.toml"
 hash = "632743d54d410c8b78fb92c94d8f3bb6a7a3faed45171f91e554877f94f82163"
-metafile = true
-
-[[files]]
-file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "7b684fef82d0e9ef75e3b9daa46ec19b9ba94be8c462769b256089b345b88e81"
 metafile = true
 
 [[files]]
