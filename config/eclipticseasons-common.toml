@@ -8,7 +8,7 @@
 	#Logic: 1 Year = 4 Seasons | 1 Season = 6 Solar Terms.
 	# Default: 7
 	# Range: 1 ~ 5000
-	LastingDaysOfEachTerm = 7
+	LastingDaysOfEachTerm = 42
 	#The index of the Solar Term when the world is first created (1-24).
 	# Default: 4
 	# Range: 1 ~ 24

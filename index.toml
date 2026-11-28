@@ -30,7 +30,7 @@ hash = "d62e7a410c4b69a23e81c4c4f1b6b1786ca968326fdfef1d06ab1322a157b9bc"
 
 [[files]]
 file = "config/eclipticseasons-common.toml"
-hash = "ba1b07f7b757e8438f07491fe20ea04d3d8d375254a300351d841ac93b0efd4c"
+hash = "34d0a01cd85c47479b116d125f88523d437a13d9e875ad20ecb6ef81f8b0a15b"
 
 [[files]]
 file = "config/fallingtree.json"
