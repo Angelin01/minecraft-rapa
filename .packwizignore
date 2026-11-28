@@ -1,5 +1,6 @@
 dist/
 overlays/
+instance
 pack.sh
 README.md
 .githooks/

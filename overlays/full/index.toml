@@ -1,18 +1,46 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ambientsounds-client.json"
+hash = "e99ab5c27f616381d5eaccaafc470d6671d291f14fcd5429de404e2f746ab5d5"
+
+[[files]]
+file = "config/firstperson.json"
+hash = "cb3ae019112a4b8b5e171604ce6f8a3cbf1990df5589b691443995b30ea58839"
+
+[[files]]
+file = "config/livinghorizon.json"
+hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
+
+[[files]]
+file = "config/subtle_effects/blocks.toml"
+hash = "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7"
+
+[[files]]
+file = "config/subtle_effects/entities.toml"
+hash = "16daa2fc00e7fc3bcdca9f044e9d6683b30022810f67c8be5e4bceaa0592ba74"
+
+[[files]]
+file = "config/subtle_effects/environment.toml"
+hash = "40d29e8114daf50be17c36c583fe2d3ad27e2a1427cea54987b5ec230e6a508c"
+
+[[files]]
+file = "config/subtle_effects/general.toml"
+hash = "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f"
+
+[[files]]
+file = "config/subtle_effects/items.toml"
+hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
-hash = "92a2077fb3d27df20550d579d14c43b1feaa605796b217efb7a9d4bdd727f3bf"
+hash = "ce347bb66818bb6cb9f23b6a8c3ba805c7d24e45f9c57ceb87cd0dc1f9cce2fa"
 metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
+hash = "27b22b995c2d58b3730324b46fd677f46afd2af92b37a8aad46b81f7630fbcae"
 metafile = true
-
-[[files]]
-file = "mods/continuity.pw.toml.disabled"
-hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
 
 [[files]]
 file = "mods/dynamiccrosshair.pw.toml"
@@ -21,12 +49,22 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "c875585a3269432ba23b379665cb287bd88517c7dbc1a22d0b5df9294f0a2ba4"
+hash = "0c5a0e89c178c0b792f11b1e691f66eec6d32f85d4fbfc4aa0d6137e33123264"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "ed1b9c3018ec4e6afbaafd1544138a4f11bc211683ecf9c5d28b42553f60e8c7"
+hash = "7464ecaa33fce3f2462a0eb75e5257d9c13b0c4cdfa0cf4b36b9f7b7fdd01f5b"
+metafile = true
+
+[[files]]
+file = "mods/first-person-model.pw.toml"
+hash = "a378b93be95a223e2b44b187d1624451f61ad0a883af0b25d41391e75e85af4b"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "f0baf3fbbb3d307bb9bf52f047973b7d6cfe981694c76b64c7c5085e19a96625"
 metafile = true
 
 [[files]]
@@ -51,25 +89,25 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fusion-block-transitions.pw.toml"
-hash = "dc24793f3b72da944c85349a0453888cc18bc1e5dccb5ffff51b3a00405bbdf3"
+hash = "0b06fa076840ce4fd3629becbf4a87367e02a6d3488ac63c630fdc25f2ba41a5"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fusion-connected-blocks.pw.toml"
-hash = "45868bc29614051d4542009cb64808751b21202d58bccd02360b2483ff4d1eff"
+hash = "294ff2beefc22d9c4e67be07f29cc2a098db6aba4d9f948fe0ee0f0e254f9dbb"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fusion-connected-glass.pw.toml"
-hash = "05c0d33b41ca1a90afae7c2ff5ef43f5c9955efbc0fe1b5bef3bc5e59c98d2ce"
+hash = "91746368efbff455a15bfa2b76ef87d1eef092e7da88d7a720da4f056801e143"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fusion-stacking-items.pw.toml"
-hash = "5e0eb43ed1298b1131819c2a8caa274435d664a9e0a816c1216d445ad68c04d1"
+hash = "8d6a6f066fc379409a1d619890b2c1f7767c7fc0eb0ffa4fed71994a4b881323"
 metafile = true
 
 [[files]]
 file = "resourcepacks/xalis-enhanced-vanilla.pw.toml"
-hash = "eadf57846a8115fd26fa6065977cf0c1bfb8b6b684444235cd060baf60226bd8"
+hash = "a6ac5363dc470cfefaf9d6101dcab5e7776f4104e5ddcd0815ef401faa172a6b"
 metafile = true

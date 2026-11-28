@@ -1,0 +1,31 @@
+{
+  "golden_apple": {
+    "displayName": "key:reviveme.item.name.golden_apple",
+    "description": "Revives with 6 hearts, a short Regeneration and a little Absorption. No health cost to the reviver.",
+    "itemResourceLocation": "minecraft:golden_apple",
+    "itemUser": "REVIVER",
+    "reviveHealth": 12,
+    "reviveFood": 10,
+    "reviveEffects": [
+      "minecraft:fire_resistance:5:100:true",
+      "minecraft:resistance:5:100:true",
+      "minecraft:regeneration:0:200",
+      "minecraft:absorption:0:600"
+    ]
+  },
+  "enchanted_golden_apple": {
+    "displayName": "key:reviveme.item.name.enchanted_golden_apple",
+    "description": "Revives at full health with Regeneration II, Absorption II and Resistance. No health cost to the reviver.",
+    "itemResourceLocation": "minecraft:enchanted_golden_apple",
+    "itemUser": "REVIVER",
+    "reviveHealth": -1,
+    "reviveFood": -1,
+    "reviveEffects": [
+      "minecraft:fire_resistance:5:100:true",
+      "minecraft:resistance:5:100:true",
+      "minecraft:regeneration:1:200",
+      "minecraft:absorption:1:2400",
+      "minecraft:resistance:0:600"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+name = "CopyID"
+filename = "CopyID-neoforge-1.21.1-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8EeIFa4B/versions/Kx2yIk2b/CopyID-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "36a2e25655c5eaa83f0e8860f5bb09745642cc6ceba9a5497b56dc3cf2d3400f10af778bc6591c5080c657d887e97ce3da9dac12e6813dec0004257cf83f04a1"
+
+[update]
+[update.modrinth]
+mod-id = "8EeIFa4B"
+version = "Kx2yIk2b"
