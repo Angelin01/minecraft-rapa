@@ -13,6 +13,10 @@ file = "agent/mc"
 hash = "49c1d096d5673915bf1c1d4f5c9b82d142324e3c04284f5c5629375f64f4b55d"
 
 [[files]]
+file = "agent/pack-dev.log"
+hash = "f03801982caa30eea95ffdfa6f67cbb4693ce33954dea35e719df5e67607120d"
+
+[[files]]
 file = "config/aether-startup.toml"
 hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
 
@@ -47,6 +51,14 @@ hash = "ce63375562c364c2bfe36a8db602c99af77b1c6b19ae7486dd9412c195f389e1"
 [[files]]
 file = "config/smoothswapping.json"
 hash = "f990f62a3f3fe1dfe1f9382218930bb725391313b557e4e660611912281586f2"
+
+[[files]]
+file = "config/solonion-client.json"
+hash = "3b25083488df1b392b417e202ade95037aee601ff4a564067c2b1d67fff60aa0"
+
+[[files]]
+file = "config/solonion.json"
+hash = "f755344c9f1d88bf443a30c8d252064fb7f1b5a86b3062d6f62b6d3051c10843"
 
 [[files]]
 file = "config/spawnermod.json"
