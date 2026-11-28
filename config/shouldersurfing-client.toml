@@ -16,7 +16,7 @@
 	# Range: 0.0 ~ 90.0
 	center_camera_when_looking_down_angle = 1.0
 	#Whether to decouple the camera rotation from the player rotation.
-	decoupled_camera = true
+	decoupled_camera = false
 	#Whether to orient the camera rotation when the player is teleported. This includes passenger (dis-)mounting and traveling through portals.
 	orient_camera_on_teleport = true
 	#Whether to apply view bobbing in shoulder surfing perspective. Set to INHERIT to inherit vanilla setting.
@@ -35,15 +35,15 @@
 		#Third person camera x-offset.
 		# Default: -0.75
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-		offset_x = -0.75
+		offset_x = -0.65
 		#Third person camera y-offset.
 		# Default: 0.0
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-		offset_y = 0.0
+		offset_y = 0.3
 		#Third person camera z-offset.
 		# Default: 4.0
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-		offset_z = 4.0
+		offset_z = 2.5
 		#Whether to dynamically adjust camera offsets depending on space constraints.
 		dynamic_offsets = true
 		#Size of the offset adjustment per step.
@@ -243,7 +243,7 @@
 		#The camera FOV when in shoulder surfing perspective. Depends on config option 'fov_override_enabled'.
 		# Default: 70.0
 		# Range: 30.0 ~ 110.0
-		fov_override = 70.0
+		fov_override = 75.0
 
 	[camera.camera_drag]
 		#x-axis multiplier for camera drag.
