@@ -29,6 +29,10 @@ file = "config/betterdays-common.toml"
 hash = "d62e7a410c4b69a23e81c4c4f1b6b1786ca968326fdfef1d06ab1322a157b9bc"
 
 [[files]]
+file = "config/eclipticseasons-common.toml"
+hash = "ba1b07f7b757e8438f07491fe20ea04d3d8d375254a300351d841ac93b0efd4c"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "86ac69f3c42a5d27a04d71323edd9dae7461575450e6ab7c7f3e45ba5cbcc907"
 
