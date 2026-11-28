@@ -42,7 +42,7 @@ hash = "dd8ea8c8544fd62672ace05f0632099bf934ac543f7eb263096bc6e0a29da005"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "abc3661cbe04d216d523436e10e59ba8f1394b80bf3304695a63f466d78fab79"
+hash = "ad8bb3ac77b9f2a080cf5fe437f9352db0b657bac20273d09c3950b9eec40e23"
 
 [[files]]
 file = "config/shouldersurfing-client.toml"
