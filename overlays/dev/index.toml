@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/copyid.pw.toml"
+hash = "4ec2ea9bc25091a0df98c845a5c4adaf46729ae706fb378cdc834428ca76e1f9"
+metafile = true
+
+[[files]]
 file = "mods/just-enough-structures.pw.toml.disabled"
 hash = "9b746ca2d5b5410e041312a49f6b67e0d3f7a7eacf6864833dc97991e3fb5926"
 
