@@ -1,14 +1,14 @@
 #Who can use revive items
 #Allowed Values: REVIVER, FALLEN, BOTH, NONE
-Item_User = "BOTH"
+Item_User = "REVIVER"
 #If debug mode should be activated (just for testing and troubleshooting)
-Debug_Mode = true
+Debug_Mode = false
 #If Revive Me is enabled
 Revive_Me_Enabled = true
 
 	["Self-Revive Settings"."General Settings"]
 		#List of all your self-revive options EXCEPT revive items (Duplicate options are allowed, can be empty). Self-revive options refresh from this list when the revive penalty ends. OPTIONS: 'CHANCE', 'RANDOM_ITEMS', 'KILL', 'STATUS_EFFECTS', 'EXPERIENCE'
-		SELF_REVIVE_OPTIONS = ["RANDOM_ITEMS", "CHANCE", "KILL", "STATUS_EFFECTS", "EXPERIENCE"]
+		SELF_REVIVE_OPTIONS = []
 		#If self-revive should be disabled if a player places you in the fallen state
 		Disable_Self_Revive_On_PVP = false
 		#If the chosen self-revive options are picked randomly.
@@ -82,7 +82,7 @@ Revive_Me_Enabled = true
 		#Max TOTAL revives (Setting to 0 will disable Revive Me!) (setting to -1 will disable the total-revive max) Refreshes when penalty timer ends.
 		# Default: 4
 		# Range: > -1
-		Max_Total_revives = 4
+		Max_Total_revives = -1
 		#Max PLAYER revives (setting to 0 will disable player-revive) (setting to -1 will disable the player-revive max) Refreshes when penalty timer ends.
 		# Default: -1
 		# Range: > -1
@@ -90,7 +90,7 @@ Revive_Me_Enabled = true
 		#Max SELF revives (setting to 0 will disable self-revive) (setting to -1 will disable the self-revive max) Refreshes when penalty timer ends.
 		# Default: 2
 		# Range: > -1
-		Max_Self_revives = 2
+		Max_Self_revives = 0
 		#Max distance another player can be to enter the fallen state (0 disables this)
 		# Default: 0
 		# Range: > 0
@@ -138,9 +138,9 @@ Revive_Me_Enabled = true
 
 		["Fallen State Settings"."General Settings"."Interaction Settings"]
 			#If a fallen player can toggle the GUI on and off, will let them use items and attack if allowed
-			Can_Toggle_GUI = true
+			Can_Toggle_GUI = false
 			#If a fallen player can pick up items
-			Can_Pick_Up_Items = true
+			Can_Pick_Up_Items = false
 			#If a fallen player can give up and die
 			Can_Give_Up = true
 			#If a fallen player can use their inventory
@@ -173,7 +173,7 @@ Revive_Me_Enabled = true
 		Time_Left = 60
 		#What happens when the timer ends, Targetable: Become targetable by mobs (does the opposite if Fallen_Is_Targetable is true), Death: Causes you to die, Revive: Uses self revive, if none left, uses player revive)
 		#Allowed Values: TARGETABLE, DEATH, REVIVE
-		Timer_Type = "TARGETABLE"
+		Timer_Type = "DEATH"
 		#If the fallen timer should pause on disconnect (Multiplayer only)
 		Pause_Fallen_Timer_On_Disconnect = false
 		#How much time (in seconds) your death timer loses each time you fall. (Less than 1 is a percentage of max death time, -1 will take away the max)
@@ -196,15 +196,15 @@ Revive_Me_Enabled = true
 	["Fallen State Settings"."Movement & Camera Settings"]
 		#What pose you have whilst fallen
 		#Allowed Values: CROUCH, PRONE, SLEEP
-		Fallen_Pose = "CROUCH"
+		Fallen_Pose = "PRONE"
 		#What perspective you have whilst fallen
 		#Allowed Values: DEFAULT, THIRD_PERSON, R_THIRD_PERSON, FIRST_PERSON
 		Fallen_Perspective = "DEFAULT"
 		#If the player may jump while fallen
 		#Allowed Values: YES, LIQUID_ONLY, NO
-		Can_Jump = "YES"
+		Can_Jump = "NO"
 		#If the player may move while fallen
-		Can_Move = true
+		Can_Move = false
 
 	["Revive Settings"."Revivee Settings"]
 		#If the reviver must look at the revivee to revive them
@@ -212,13 +212,13 @@ Revive_Me_Enabled = true
 		#How much health you will be revived with, -1 is max health, Less than 1 is percentage
 		# Default: 10.0
 		# Range: -1.0 ~ 2.147483647E9
-		Revive_Health = 10.0
+		Revive_Health = 6.0
 		#How much food you will be revived with, -1 is max food, Less than 1 is percentage
 		# Default: 6.0
 		# Range: -1.0 ~ 2.147483647E9
 		Revive_Food = 6.0
 		#What effects you revive with (ModId:PotionEffect:Amplification:Ticks:HideEffect <-optional)(minecraft:fire_resistance:3:100 or minecraft:resistance:3:100:true)
-		Revive_Effects = ["minecraft:fire_resistance:5:100:true", "minecraft:resistance:5:100:true"]
+		Revive_Effects = ["minecraft:fire_resistance:5:100:true", "minecraft:resistance:5:100:true", "minecraft:slowness:0:600", "minecraft:weakness:0:600"]
 		#Give back all of the potion effects the player had before entering the fallen state
 		Revert_Effects_On_Revive = false
 		#What effects you won't gain back on revive. Add "//" to make it a whitelist instead. Add ';MobEffectCategory;' to block/allow effect categories. Usage: (ModId:PotionEffect) 'minecraft:slowness' or 'slowness' or 'minecraft'. Usage2: (MobEffectCategory) ';HARMFUL;' or ';NEUTRAL;' or ';BENEFICIAL;'
@@ -228,10 +228,10 @@ Revive_Me_Enabled = true
 		#How long to revive someone
 		# Default: 3
 		# Range: > 0
-		Revive_Time = 3
+		Revive_Time = 5
 		#What the reviver will lose (Reviver can use ITEM without it being selected. Selecting ITEM while Revive Items are disabled will disable this revive option.)
 		#Allowed Values: NONE, HEALTH, EXPERIENCE, FOOD, ITEM
-		Penalty_Type = "FOOD"
+		Penalty_Type = "HEALTH"
 		#Amount that will be taken from reviver, Numbers below 1 and greater than 0 will turn it into a percentage
 		Penalty_Amount = 10.0
 		#If revive progress resets when damage is taken
