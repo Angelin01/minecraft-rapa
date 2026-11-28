@@ -19,14 +19,14 @@ spawnEggUseSoundVolume = 0.5
 spawnEggUseParticles = true
 
 [itemRarity]
-particlesDisplayType = "ON"
+particlesDisplayType = "NOT_COMMON"
 particleColorType = "NAME_COLOR"
 mixedColorName = true
 useItemBorder = true
 colorOverrides = [  ]
-particleMaxHeight = 1.0
-particleMaxSpeed = 1.0
-particleDensity = 1.0
+particleMaxHeight = 0.75
+particleMaxSpeed = 0.5
+particleDensity = 0.4
 
 [projectiles]
 enderPearlTrailDensity = 0.5
