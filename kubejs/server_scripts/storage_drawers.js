@@ -1,14 +1,14 @@
-const COPPER = 'minecraft:copper_ingot';
-const ZINC = 'create:zinc_ingot';
+const COPPER = '#c:ingots/copper';
+const ZINC = '#c:ingots/zinc';
 
 const STORAGE_TIERS = [
   ['obsidian',  'minecraft:obsidian',        'storagedrawers:upgrade_template',          COPPER],
-  ['copper',    'minecraft:copper_ingot',    'storagedrawers:obsidian_storage_upgrade',  COPPER],
-  ['iron',      'minecraft:iron_ingot',      'storagedrawers:copper_storage_upgrade',    ZINC  ],
-  ['gold',      'minecraft:gold_ingot',      'storagedrawers:iron_storage_upgrade',      COPPER],
-  ['emerald',   'minecraft:emerald',         'storagedrawers:gold_storage_upgrade',      COPPER],
-  ['diamond',   'minecraft:diamond',         'storagedrawers:emerald_storage_upgrade',   COPPER],
-  ['netherite', 'minecraft:netherite_ingot', 'storagedrawers:diamond_storage_upgrade',   COPPER]
+  ['copper',    '#c:ingots/copper',          'storagedrawers:obsidian_storage_upgrade',  COPPER],
+  ['iron',      '#c:ingots/iron',            'storagedrawers:copper_storage_upgrade',    ZINC  ],
+  ['gold',      '#c:ingots/gold',            'storagedrawers:iron_storage_upgrade',      COPPER],
+  ['emerald',   '#c:gems/emerald',           'storagedrawers:gold_storage_upgrade',      COPPER],
+  ['diamond',   '#c:gems/diamond',           'storagedrawers:emerald_storage_upgrade',   COPPER],
+  ['netherite', '#c:ingots/netherite',       'storagedrawers:diamond_storage_upgrade',   COPPER]
 ];
 
 const UPGRADE_KEY = {
@@ -77,17 +77,17 @@ ServerEvents.recipes(event => {
     'TCT',
     'PDP',
     'TIT'
-  ], CONTROLLER_KEY, { P: 'minecraft:piston', I: 'minecraft:iron_ingot' });
+  ], CONTROLLER_KEY, { P: 'minecraft:piston', I: '#c:ingots/iron' });
 
   replace('storagedrawers:controller', 1, [
     'TCT',
     'RDR',
     'TXT'
-  ], CONTROLLER_KEY, { R: 'minecraft:comparator', X: 'minecraft:diamond' });
+  ], CONTROLLER_KEY, { R: 'minecraft:comparator', X: '#c:gems/diamond' });
 
   replace('storagedrawers:controller_io', 1, [
     'TCT',
     'RDR',
     'TGT'
-  ], CONTROLLER_KEY, { R: 'minecraft:comparator', G: 'minecraft:gold_ingot' });
+  ], CONTROLLER_KEY, { R: 'minecraft:comparator', G: '#c:ingots/gold' });
 });
