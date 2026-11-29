@@ -10,7 +10,7 @@
 	#If players and mobs can trample farmland
 	allowTrampling = false
 	#If torches can be extinguished through interactions like campfires.
-	torchExtinguishing = true
+	torchExtinguishing = false
 	#If snow and grass can combine to form snowlogged frosted grass.
 	allowGrassFrosting = true
 

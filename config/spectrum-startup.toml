@@ -83,7 +83,7 @@ forfeiture_can_destroy_block_entities = true
 #When a player places decay, add an entry to the server log
 log_placing_of_decay = true
 #Allow End Portals to be aligned in any shape, not only 3x3
-allow_dynamic_end_portal_shape = true
+allow_dynamic_end_portal_shape = false
 #The audio volume for Spectrums crafting blocks. Set to 0.0 to turn those sounds off completely.
 block_sound_volume = 0.5
 #The volume for audio that plays when close to certain ores
