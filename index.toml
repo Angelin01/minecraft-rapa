@@ -1,20 +1,72 @@
 hash-format = "sha256"
 
 [[files]]
-file = "AGENTS.md"
-hash = "2d1978afe2db45e1520312d85038f64ea1236cf000463b542e2c2ea7dcb70b39"
+file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
+hash = "0ce694b7842011f30705cbadc1140a105e15eabe5983dd62605d82e57fefd201"
 
 [[files]]
-file = "CLAUDE.md"
-hash = "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+file = "config/EndRemastered-NeoForge/Eyes/cold_eye.json"
+hash = "c4c4ab0d7606039bd261d43dd2f1800ba846e61dc8e9961b8ac4358cfabea768"
 
 [[files]]
-file = "agent/mc"
-hash = "49c1d096d5673915bf1c1d4f5c9b82d142324e3c04284f5c5629375f64f4b55d"
+file = "config/EndRemastered-NeoForge/Eyes/corrupted_eye.json"
+hash = "121aeee0689da901f5f79589ef7382b94c04bdefc0a87ea0ffebeac467dfbdf2"
 
 [[files]]
-file = "agent/pack-dev.log"
-hash = "2870e8f823710ff90abb0ce729d1cff6d74d88275ef9788bb86af66a6dee2a72"
+file = "config/EndRemastered-NeoForge/Eyes/cryptic_eye.json"
+hash = "ef23863e4d876d0aa07af8d57f5d561b90ca72ef47441321fee2afdcf6202624"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/cursed_eye.json"
+hash = "25b39227a4ef5f485544a0824baa72a8f676bd7ded445769bb538c6adc901ebd"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/evil_eye.json"
+hash = "f5c592ff7652da20f93acc2137675a1cee29b4ecb905f56e9b35dadebd396e65"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/exotic_eye.json"
+hash = "b2bc84a480810af68e8c555b366fff36ecb67e6eeda2782210eb38d15c957353"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/guardian_eye.json"
+hash = "a1c9380a91f328df917aad9bb1e4e605f2ca5695be7b8207cf581b8e03d63a63"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/lost_eye.json"
+hash = "791e725cce8319f03a71d7f6e534145dd698c4c0faea56a80d6be8090b1c7d76"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/magical_eye.json"
+hash = "1249d8322568693f552dc08271969dd24a357f53368820bc620f49abdc22dcf0"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/nether_eye.json"
+hash = "9110bfcb931f9bf435c0e406ff9c4f62700555ac5283ce9131058d2afa23ed8d"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/old_eye.json"
+hash = "c874c9c16ab5eb793ab8e0385f826f832e33050f2155c617fe5557fa78ae9119"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/rogue_eye.json"
+hash = "a60c6e8ae4ddec04656e923ffd2800bb02108e75c5d658b478a7a501c794576b"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/undead_eye.json"
+hash = "a9a571a279c7c20672d48aa7fb2546c461868cf1b80962e1367409f104c63ee8"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/witch_eye.json"
+hash = "f9f352e40cbeff3751ca222d4e4d896455d39ed5741773458224cf530508082b"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/Eyes/wither_eye.json"
+hash = "86499d5affe90f36aac3df626303ac797e44fd1f08719d3041f5be4174e458c7"
+
+[[files]]
+file = "config/EndRemastered-NeoForge/endrem.json"
+hash = "61eae5780b9b41d327e3c59c1d1df845a56bcd8f3d2ac95ea3c086b53ffff9d4"
 
 [[files]]
 file = "config/aether-startup.toml"
@@ -29,6 +81,10 @@ file = "config/betterdays-common.toml"
 hash = "d62e7a410c4b69a23e81c4c4f1b6b1786ca968326fdfef1d06ab1322a157b9bc"
 
 [[files]]
+file = "config/chunkloaders-common.toml"
+hash = "b69be73a9576851d86c103c999abe124d08edecd2bb19b0fe2230ce0d7ece73e"
+
+[[files]]
 file = "config/eclipticseasons-common.toml"
 hash = "34d0a01cd85c47479b116d125f88523d437a13d9e875ad20ecb6ef81f8b0a15b"
 
@@ -39,6 +95,10 @@ hash = "86ac69f3c42a5d27a04d71323edd9dae7461575450e6ab7c7f3e45ba5cbcc907"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "09859b8746543525e34cb84b95863776de49ba44a1af76a944fc840dd11a0f0c"
+
+[[files]]
+file = "config/nomansland-common.toml"
+hash = "83fe2cf001632fc9675171384bbef6a380a7821ffe69285438bf577e59695a4e"
 
 [[files]]
 file = "config/presencefootsteps/userconfig.json"
@@ -85,6 +145,10 @@ file = "config/spawnermod.json"
 hash = "94fb6ce899b801534d7eb77bcc91e6f5d7cde1443c79ec466819f18a18775466"
 
 [[files]]
+file = "config/spectrum-startup.toml"
+hash = "75558bf6992bdb949fb0b9edf3df7ff4dd5c3dd32b465254a8c256ea279734ba"
+
+[[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "f8d5de91ca48ec36bd7a6ee42ab2ee9498325775a6d07e80ad4ede9759b1709c"
 
@@ -103,6 +167,98 @@ hash = "0c47c3b80058e35130a3637bba0ef205b3ef9f2fac7d574960109d2d46749960"
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "c3c08cdb8b2b41ddaec1716598690b82c250874b246b5adffbe389d6d092e1c9"
+
+[[files]]
+file = "kubejs/client_scripts/endrem.js"
+hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/aether/aether_eye.json"
+hash = "1b3909d4b7a5deaa506a7047ff2ccfe34d9d655802328b53c68ee45b2cb09f5b"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/blocks/potato_eye.json"
+hash = "1b3909d4b7a5deaa506a7047ff2ccfe34d9d655802328b53c68ee45b2cb09f5b"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/minecraft/entities/skeleton_horse.json"
+hash = "e308749917df26a1701e13d354b02d89b3877630d6715ed3cc5179c8d2b405e5"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/minecraft/entities/witch.json"
+hash = "e308749917df26a1701e13d354b02d89b3877630d6715ed3cc5179c8d2b405e5"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/rumor_books_common.json"
+hash = "cc3c2a873a71ac53617008700ec99ead2df3c69b557c23309283374e6d56b921"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_modifiers/rumor_books_library.json"
+hash = "19de84b662e71237e6e2e67b7104a749206d744e02984397afd3d77e01df1732"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/endrem/nether_eye.json"
+hash = "9c8ee09fac8fbc565142686eae655d78dfb52e5094f5fa388f28d6e8ae75b50f"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/endrem/old_eye.json"
+hash = "19bf0c06d61062fb24f8952bf6630bb43dfcbce6443535a31ea215985ba1e69e"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/endrem/rogue_eye.json"
+hash = "adde968ce23d7cebf60f7d90951c384c63e4905149be0e21bbb8dfe984582352"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/endrem/rumor_book.json"
+hash = "38c767718d5eebeb9cac4a8b90d29d14c9523d3fcb23cc3c26a0f832916551ab"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/endrem/witch_eye.json"
+hash = "f6068c8561be2856e3be12008ad6b66fe957feee102bfcfa86c784c11a168b00"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "028e414221f51662fc6991b345ebaa21a48c854699688ef01fdcf2111f9a8921"
+
+[[files]]
+file = "kubejs/server_scripts/aeronautics.js"
+hash = "5cb89ee48ccb33d7a69e97672a94c49942bd106891b0671769db5b0e8dfcf123"
+
+[[files]]
+file = "kubejs/server_scripts/create.js"
+hash = "613073886b49ae65a1eaed482be3e56b901fb380e119d787f232524b911689dc"
+
+[[files]]
+file = "kubejs/server_scripts/endrem.js"
+hash = "ad66ee002ecdf651c89fe4bc935420281b7e2ba44800a3d50dafe404e8e44a30"
+
+[[files]]
+file = "kubejs/server_scripts/explorers_compass.js"
+hash = "160faeeb13a4b56b62bd75e6a54ec6e67d1fbb2dfb78e78f8b6f9e542533109f"
+
+[[files]]
+file = "kubejs/server_scripts/map_atlases.js"
+hash = "af547883e00b09835eb3e4e11ec48c3038d08fb6caeb2befe5f40b6eac32564d"
+
+[[files]]
+file = "kubejs/server_scripts/natures_compass.js"
+hash = "7675db600d9ccd2478e23baf77dadb5e34a87fa201fad60db3794da5cdc6f879"
+
+[[files]]
+file = "kubejs/server_scripts/respawnable_pets.js"
+hash = "3df49916f25020b7d68be593dc88359dceda0985f083ee7d5f6fded2ba43547c"
+
+[[files]]
+file = "kubejs/server_scripts/storage_drawers.js"
+hash = "9b752c0f835b0ff7fc450f9c7ca551c2c5468e665d67f4708acfbd2c24733963"
+
+[[files]]
+file = "kubejs/startup_scripts/create.js"
+hash = "ad5452d38dd060be29f89be0b603c6495332be84e76d2156bb0231a097b325d6"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -127,6 +283,11 @@ metafile = true
 [[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
+metafile = true
+
+[[files]]
+file = "mods/almanac.pw.toml"
+hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
 metafile = true
 
 [[files]]
@@ -525,6 +686,11 @@ hash = "c4d0b07c93f9260ab8c3fe3764fa0a78a5d1f2c411a6dbe4c61390ba81fd670c"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
 file = "mods/equipment-compare.pw.toml"
 hash = "43279223cb39ac43f55d037f24b06f78bd8258903dac80bd1db547f25124232a"
 metafile = true
@@ -732,6 +898,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "80da9a0429682809b417e1f706aa43d6345b73e3581afe7be50b95b2aa7f2297"
 metafile = true
 
 [[files]]
@@ -1022,6 +1193,11 @@ metafile = true
 [[files]]
 file = "mods/sky-villages-forge.pw.toml"
 hash = "49293cb0b33f4acd9b12a1ea953532821d001040f5f5010a4de7b5c461d1214c"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
 
 [[files]]

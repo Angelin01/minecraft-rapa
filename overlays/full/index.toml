@@ -33,6 +33,10 @@ file = "config/subtle_effects/items.toml"
 hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
 
 [[files]]
+file = "kubejs/config/defaultoptions.txt"
+hash = "dc260876d7ca832f27f253648bf7769c01ab8b16fb6a43972b81fcffc8c836be"
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
 hash = "ce347bb66818bb6cb9f23b6a8c3ba805c7d24e45f9c57ceb87cd0dc1f9cce2fa"
 metafile = true
