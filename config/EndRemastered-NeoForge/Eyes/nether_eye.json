@@ -1,0 +1,8 @@
+{
+  "id": "nether_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "kubejs:endrem/nether_eye",
+  "loot_tables_id": [
+    "betterfortresses:chests/keep"
+  ]
+}

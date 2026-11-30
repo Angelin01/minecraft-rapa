@@ -2,7 +2,8 @@ dist/
 overlays/
 instance
 pack.sh
-README.md
+*.md
+agent/
 .githooks/
 *.sh
 *.disabled

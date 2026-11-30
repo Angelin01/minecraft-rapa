@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "entries": [
+    "kubejs:rumor_books_common",
+    "kubejs:rumor_books_library"
+  ]
+}

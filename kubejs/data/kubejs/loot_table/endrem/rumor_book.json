@@ -1,0 +1,452 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Sands of the Pharaohs",
+              "author": "Unknown Robber",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The pharaohs did not go to their graves alone. Past the tomb, behind the one no thief could find, lies an eye older than any of them. I found the door. I never found the way out."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "jungle temple",
+              "author": "Tom",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "jungle temple, vines everywhere, arrows from the walls. skip the side rooms, the good stuff is right at the heart of it. pretty sure the eye blinked at me when i picked it up"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Letter from the Front",
+              "author": "Captain Hollis",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The fortresses of the burning lands are larger than we were told. The men whisper that the keep holds an eye forged in that heat. Half of them believe it. None of them want to check."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Swamp Recipes",
+              "author": "Old Maud",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Toad legs, a pinch of sugar, and never trust a witch who smiles. They keep their best ingredients in the chest by the cauldron. Sometimes, they say, an eye. Not a toad's."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Above the Clouds",
+              "author": "A Traveler",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Glowstone frame, a bucket of water, and the sky opens up. Floating islands. A queen in a silver dungeon guards an eye. She will not fight until you speak to her, and she only yields it once she is beaten."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "the crying",
+              "author": "a traveler",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "dark tower in the twilight forest. something at the top keeps crying and its tears BURN. killed it and it dropped an eye that keeps staring at me. put it in a chest. its still staring"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "On the Lich",
+              "author": "Twilight Scholar",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The lich of the twilight towers hides behind shields of bone and magic. Those who break them claim it carried an eye that belongs to no living thing."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "ẅ̷̛ḧ̴o̸ ̷w̶r̷o̵t̶e̶ ̷t̶h̴i̸s̵",
+              "author": "???",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "text": "",
+                  "extra": [
+                    {
+                      "text": "they call it the night lich. it rises when the stars come out and the dead follow it. i killed it. it dropped an eye covered in ",
+                      "obfuscated": false
+                    },
+                    {
+                      "text": "symbols i cant read",
+                      "obfuscated": true
+                    },
+                    {
+                      "text": ". i hear it at night. ",
+                      "obfuscated": false
+                    },
+                    {
+                      "text": "it wants to go home",
+                      "obfuscated": true
+                    },
+                    {
+                      "text": ". the end is home",
+                      "obfuscated": false
+                    }
+                  ]
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Bloom of the Void",
+              "author": "Survivor",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Not every monster walks. Some grow. A great blossom, rooted where no light reaches, nurtures an eye like a seed. Burn the flower. Keep the seed."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Pirate's Ledger",
+              "author": "Quartermaster",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Item: one chest, buried. Item: one map to said chest. Item: one black eye, cursed, buried with the gold where X marks the spot. Do not dig it up."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "igloo",
+              "author": "Ana",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Every igloo has a basement. Look under the carpet and go down the ladder. Something very cold was waiting down there for me."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Deserter's Confession",
+              "author": "Former Pillager",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "I left the outpost the night they brought the eye in. Corrupted, they called it, and they were proud of it. It sits in the tower chest still, with the crossbows and the loot."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "lost again",
+              "author": "Mike",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "these old mines go on FOREVER. rails everywhere, chests in minecarts. one had an eye. took me 3 days to find my way out. bring torches. bring more torches"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "The Mansion",
+              "author": "Cartographer's Apprentice",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "A mansion in the dark forest, full of illagers who speak with spells. Their evokers carry eyes of pure magic. Strike them down before their fangs strike you."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Tides",
+              "author": "Lighthouse Keeper",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Out at sea there is a temple, and in it guardians older than the waves. The eldest of them sees through an eye of the deep. It will not give it up while it lives."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "bastion",
+              "author": "a traveler",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "bastion treasure room. SO MUCH GOLD. piglins lost their minds when i opened the chest. grabbed the eye inside and ran. dont look back"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Echoes",
+              "author": "Silent Explorer",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Far below, there are cities older than the deepslate. Do not run. Do not speak. Among the forgotten chests lies an eye that hums with the same silence."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "trial chambers",
+              "author": "Leo",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The vaults in the ominous trial chambers give the best loot. I got an eye out of one. Once. I spent the whole week trying to get another."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "The Withering",
+              "author": "Old Myth",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "They say a fool once raised a beast of three skulls from soul and sand. It burned the land black. When at last it fell, an eye rolled from its ashes, dark as the void it was born from."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Colors of the Sea",
+              "author": "Coral Diver",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The sea has four living colors, and one beating heart. Bring them together with an eye of ender and glowing ink, and the ocean will shape an eye of its own."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "it happened",
+              "author": "Frank",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "been fishing for weeks. pufferfish, boots, more boots. caught an EYE today. a real eye. what am i even supposed to do with this thing"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Harvest Tales",
+              "author": "Farmer's Wife",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "The best farmers know a thing or two about the land. The truly masterful ones will trade an eye for a fortune in emeralds. A potato's eye, of all things."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
