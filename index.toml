@@ -89,6 +89,10 @@ file = "config/eclipticseasons-common.toml"
 hash = "34d0a01cd85c47479b116d125f88523d437a13d9e875ad20ecb6ef81f8b0a15b"
 
 [[files]]
+file = "config/emixx/config.json"
+hash = "2a0b09767a2e9009ba6f87b702e3020b014bda8e4dfeee3bbb897e365005ef41"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "86ac69f3c42a5d27a04d71323edd9dae7461575450e6ab7c7f3e45ba5cbcc907"
 
