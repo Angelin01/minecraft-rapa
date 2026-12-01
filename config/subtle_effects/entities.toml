@@ -70,9 +70,9 @@ glowingPotionRings = true
 
 [humanoids.frostyBreath]
 displayType = "DEFAULT"
-alpha = 0.5
-waitTime = 60
-seasons = "DEFAULT"
+alpha = 0.25
+waitTime = 200
+seasons = "WINTER_ONLY"
 additionalBiomes = [  ]
 
 [humanoids.player]

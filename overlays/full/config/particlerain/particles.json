@@ -1,0 +1,21 @@
+{
+  "rain": {},
+  "vertical_fog_after_rain": {},
+  "splatter": {},
+  "skittering_dust": {},
+  "smoke": {},
+  "heavy_snow": {},
+  "vertical_fog": {},
+  "streak": {},
+  "fog_after_rain": {},
+  "shrub": {},
+  "ripple": {},
+  "snow": {},
+  "heavy_rain": {
+    "stormWindStrength": 0.7,
+    "size": 1.0
+  },
+  "dust": {},
+  "dust_haze": {},
+  "fog": {}
+}

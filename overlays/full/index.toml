@@ -13,12 +13,20 @@ file = "config/livinghorizon.json"
 hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
 
 [[files]]
+file = "config/particlerain/config.json"
+hash = "bcc56089ff1b8d6574218518e43d1eb4da20fd76388ff726549758e1131825a1"
+
+[[files]]
+file = "config/particlerain/particles.json"
+hash = "e2b9ae5a48930d6dde19300c4968fafef7f5f20d444ad1c91598a1a61a304be7"
+
+[[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7"
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
-hash = "16daa2fc00e7fc3bcdca9f044e9d6683b30022810f67c8be5e4bceaa0592ba74"
+hash = "6af3e384eee6e8543031142cd793c6be43a5c7c82574a656fe9c63ea8685f2c8"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
