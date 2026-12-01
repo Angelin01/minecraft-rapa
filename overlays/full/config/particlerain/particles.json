@@ -11,7 +11,10 @@
   "shrub": {},
   "ripple": {},
   "snow": {},
-  "heavy_rain": {},
+  "heavy_rain": {
+    "stormWindStrength": 0.7,
+    "size": 1.0
+  },
   "dust": {},
   "dust_haze": {},
   "fog": {}
