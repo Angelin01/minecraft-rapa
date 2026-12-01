@@ -1,16 +1,16 @@
 #treephysics.config.despawn_time.tooltip
 # Default: 144000
 # Range: > -1
-despawn_time = 144000
+despawn_time = 48000
 #treephysics.config.small_tree_maximum.tooltip
 # Default: 5
 # Range: > 1
 small_tree_maximum = 5
 #treephysics.config.despawn_behavior.tooltip
 #Allowed Values: NO_DESPAWN, DESPAWN_SMALL, DESPAWN_ALL
-despawn_behavior = "DESPAWN_SMALL"
+despawn_behavior = "DESPAWN_ALL"
 #treephysics.config.drop_items_on_despawn.tooltip
-drop_items_on_despawn = false
+drop_items_on_despawn = true
 #treephysics.config.rooted_dirt_generation.tooltip
 rooted_dirt_generation = true
 #treephysics.config.remove_rooted_dirt.tooltip
@@ -33,7 +33,7 @@ leaf_walking_speed = 0.67
 #treephysics.config.tree_entity_damage.tooltip
 # Default: 25.0
 # Range: 0.0 ~ 1.7976931348623157E308
-tree_entity_damage = 25.0
+tree_entity_damage = 30.0
 
 [physics]
 	#treephysics.config.gravity_multiplier.tooltip
