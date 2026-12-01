@@ -158,7 +158,7 @@ hash = "f8d5de91ca48ec36bd7a6ee42ab2ee9498325775a6d07e80ad4ede9759b1709c"
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
-hash = "b3ad81161139991aa9285633c1d3293a8cc9bbf5216d351c08df64deafb509f7"
+hash = "b841896b2e275a2731926439bd8b4aaa43f858496c28d62a9dee8f732b50fee7"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
