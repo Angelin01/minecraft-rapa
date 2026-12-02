@@ -93,10 +93,6 @@ file = "config/emixx/config.json"
 hash = "2a0b09767a2e9009ba6f87b702e3020b014bda8e4dfeee3bbb897e365005ef41"
 
 [[files]]
-file = "config/fallingtree.json"
-hash = "86ac69f3c42a5d27a04d71323edd9dae7461575450e6ab7c7f3e45ba5cbcc907"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "09859b8746543525e34cb84b95863776de49ba44a1af76a944fc840dd11a0f0c"
 
@@ -177,8 +173,24 @@ file = "config/supplementaries-common.toml"
 hash = "c3c08cdb8b2b41ddaec1716598690b82c250874b246b5adffbe389d6d092e1c9"
 
 [[files]]
+file = "config/treephysics-common.toml"
+hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
+
+[[files]]
 file = "kubejs/client_scripts/endrem.js"
 hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
+
+[[files]]
+file = "kubejs/data/coffee_delight/neoforge/biome_modifier/add_coffee_bush.json"
+hash = "169965530924bf4f3a05eda8978fcb025deb7f294330ed72120c31bc4e50684a"
+
+[[files]]
+file = "kubejs/data/coffee_delight/worldgen/configured_feature/coffee_bush.json"
+hash = "cbaf90300645702d723c81cf21c7aeac22772765c46e608eb626bd629b0926c3"
+
+[[files]]
+file = "kubejs/data/coffee_delight/worldgen/placed_feature/coffee_bush.json"
+hash = "4e953e83504143daeb608ba479e84b8c83dee0718bd080833b8a6af8b14f435b"
 
 [[files]]
 file = "kubejs/data/endrem/loot_table/aether/aether_eye.json"
@@ -380,6 +392,11 @@ hash = "b8837889b804dacb837572fcf16032cd531b5814e1817ed0d6a35523cc9c5d86"
 metafile = true
 
 [[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
+metafile = true
+
+[[files]]
 file = "mods/building-wands.pw.toml"
 hash = "98de570e4873e332455e5526ed5b62779cdb23c217efac51ad864ae510861456"
 metafile = true
@@ -452,6 +469,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
+metafile = true
+
+[[files]]
+file = "mods/coffee-delight.pw.toml"
+hash = "9256f36269730b44e88c8c4c3f2cd98f237269516f8d7ce3357020e987355baa"
 metafile = true
 
 [[files]]
@@ -717,11 +739,6 @@ metafile = true
 [[files]]
 file = "mods/extra-mod-integrations.pw.toml"
 hash = "1c516c3cdedc1a2b6bdd4d7ab12469142d5ee9dadc03e815be3f2a04b95f7135"
-metafile = true
-
-[[files]]
-file = "mods/fallingtree.pw.toml"
-hash = "7d61ad815f97afb27f7e97475e80376aa19fecf25a1b04a500a4c3a6e5055973"
 metafile = true
 
 [[files]]
@@ -1357,6 +1374,11 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "8570c3bf9c3811db6a0bf36218270df792dc9de8231103100e1f3e2f1ac41e01"
+metafile = true
+
+[[files]]
+file = "mods/tree-physics.pw.toml"
+hash = "0c084b716102bb33d1b14ebd707a732cd807ddebc135989ee12664b58e3ad7f8"
 metafile = true
 
 [[files]]
