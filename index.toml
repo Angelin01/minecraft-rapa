@@ -93,6 +93,10 @@ file = "config/emixx/config.json"
 hash = "2a0b09767a2e9009ba6f87b702e3020b014bda8e4dfeee3bbb897e365005ef41"
 
 [[files]]
+file = "config/loadingscreentips.json"
+hash = "2a0d9917bc516b301a9bfc38179769fea8253a42f23fb8d0d537de28c4f08229"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "09859b8746543525e34cb84b95863776de49ba44a1af76a944fc840dd11a0f0c"
 
@@ -175,6 +179,14 @@ hash = "c3c08cdb8b2b41ddaec1716598690b82c250874b246b5adffbe389d6d092e1c9"
 [[files]]
 file = "config/treephysics-common.toml"
 hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "c4c666a5dd8d9aaeb827620cb7c2999e49e96190bb3ac763fcc07074d7ff706b"
+
+[[files]]
+file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
+hash = "6d535640241e49b0ddf21aa50bf36629c79b465fb07532f07edf9f1bf6f375c6"
 
 [[files]]
 file = "kubejs/client_scripts/endrem.js"
