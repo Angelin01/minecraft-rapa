@@ -1,0 +1,70 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  PACKWIZ_VERSION: v0.0.0-20261014010756-170b22d78595
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: packwiz-cache
+        with:
+          path: ${{ runner.temp }}/packwiz
+          key: packwiz-${{ runner.os }}-${{ env.PACKWIZ_VERSION }}
+
+      - if: steps.packwiz-cache.outputs.cache-hit != 'true'
+        name: Install packwiz
+        run: GOBIN="$RUNNER_TEMP/packwiz" go install "github.com/packwiz/packwiz@${PACKWIZ_VERSION}"
+
+      - run: echo "$RUNNER_TEMP/packwiz" >> "$GITHUB_PATH"
+
+      - run: ./pack.sh build-all
+
+      - name: Collect variants
+        run: |
+          mkdir public
+          for variant in lite full; do
+            { echo pack.toml; echo index.toml; sed -n 's/^file = "\(.*\)"$/\1/p' "dist/$variant/index.toml"; } \
+              | rsync -a --files-from=- "dist/$variant/" "public/$variant/"
+          done
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: deployment
