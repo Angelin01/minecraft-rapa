@@ -128,6 +128,33 @@ build() {
 
     sed -i -E "s/^(name = \".*)\"$/\1 ($name)\"/" "dist/$name/pack.toml"
     (cd "dist/$name" && packwiz refresh)
+
+    restore_overlay_preserve_flags "dist/$name/index.toml" "$@"
+    (cd "dist/$name" && packwiz refresh)
+}
+
+restore_overlay_preserve_flags() {
+    local index=$1 o dir
+    shift
+    for o in "$@"; do
+        dir=$(overlay_dir "$o")
+        if [ "$dir" != . ]; then
+            copy_preserve_flags "$dir/index.toml" "$index"
+        fi
+    done
+}
+
+preserved_files() {
+    awk '/^\[\[files\]\]/ { file = "" } /^file = / { file = $3 } /^preserve = true/ { print file }' "$1"
+}
+
+copy_preserve_flags() {
+    local file
+    preserved_files "$1" | while read -r file; do
+        if ! preserved_files "$2" | grep -qxF "$file"; then
+            sed -i "s|^file = $file$|&\npreserve = true|" "$2"
+        fi
+    done
 }
 
 cmd=${1:-empty}
