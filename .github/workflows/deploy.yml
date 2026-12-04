@@ -42,7 +42,7 @@ jobs:
       - name: Collect variants
         run: |
           mkdir public
-          for variant in lite full; do
+          for variant in lite full server; do
             { echo pack.toml; echo index.toml; sed -n 's/^file = "\(.*\)"$/\1/p' "dist/$variant/index.toml"; } \
               | rsync -a --files-from=- "dist/$variant/" "public/$variant/"
           done

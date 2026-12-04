@@ -10,7 +10,8 @@ help() {
     cat <<EOF
 usage: ${0##*/} <command>
   build <overlay...>    build one variant, named after the last overlay
-  build-all             build lite, full and dev
+  build-all             build lite, full, server (full without preserved
+                        configs) and dev
   dev [overlay...]      build overlays (default: full dev), serve it,
                         rebuild on changes
   clean                 remove dist/
@@ -148,6 +149,16 @@ preserved_files() {
     awk '/^\[\[files\]\]/ { file = "" } /^file = / { file = $3 } /^preserve = true/ { print file }' "$1"
 }
 
+# Servers aren't hand managed ever, so we ignore preserve
+build_server() {
+    mkdir -p dist/server
+    find dist/server -mindepth 1 -delete
+    cp -r dist/full/. dist/server/
+    sed -i '/^preserve = true$/d' dist/server/index.toml
+    sed -i -E 's/^(name = ".*) \(full\)"$/\1 (server)"/' dist/server/pack.toml
+    (cd dist/server && packwiz refresh)
+}
+
 copy_preserve_flags() {
     local file
     preserved_files "$1" | while read -r file; do
@@ -177,6 +188,7 @@ case "$cmd" in
         prepare
         build lite
         build full
+        build_server
         build full dev
         ;;
     dev)
