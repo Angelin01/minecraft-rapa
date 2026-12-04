@@ -71,6 +71,7 @@ hash = "61eae5780b9b41d327e3c59c1d1df845a56bcd8f3d2ac95ea3c086b53ffff9d4"
 [[files]]
 file = "config/accessories.json5"
 hash = "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8"
+preserve = true
 
 [[files]]
 file = "config/aether-common.toml"
@@ -99,10 +100,12 @@ hash = "34d0a01cd85c47479b116d125f88523d437a13d9e875ad20ecb6ef81f8b0a15b"
 [[files]]
 file = "config/emixx/config.json"
 hash = "2a0b09767a2e9009ba6f87b702e3020b014bda8e4dfeee3bbb897e365005ef41"
+preserve = true
 
 [[files]]
 file = "config/loadingscreentips.json"
 hash = "2a0d9917bc516b301a9bfc38179769fea8253a42f23fb8d0d537de28c4f08229"
+preserve = true
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -115,6 +118,7 @@ hash = "83fe2cf001632fc9675171384bbef6a380a7821ffe69285438bf577e59695a4e"
 [[files]]
 file = "config/presencefootsteps/userconfig.json"
 hash = "dd8ea8c8544fd62672ace05f0632099bf934ac543f7eb263096bc6e0a29da005"
+preserve = true
 
 [[files]]
 file = "config/quark-common.toml"
@@ -139,14 +143,17 @@ hash = "8b78446211892a582dfce93b4a9a6adee469ec8f743a335fa7185514bb492b52"
 [[files]]
 file = "config/shouldersurfing-client.toml"
 hash = "ce63375562c364c2bfe36a8db602c99af77b1c6b19ae7486dd9412c195f389e1"
+preserve = true
 
 [[files]]
 file = "config/smoothswapping.json"
 hash = "f990f62a3f3fe1dfe1f9382218930bb725391313b557e4e660611912281586f2"
+preserve = true
 
 [[files]]
 file = "config/solonion-client.json"
 hash = "3b25083488df1b392b417e202ade95037aee601ff4a564067c2b1d67fff60aa0"
+preserve = true
 
 [[files]]
 file = "config/solonion.json"
@@ -163,22 +170,27 @@ hash = "75558bf6992bdb949fb0b9edf3df7ff4dd5c3dd32b465254a8c256ea279734ba"
 [[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "f8d5de91ca48ec36bd7a6ee42ab2ee9498325775a6d07e80ad4ede9759b1709c"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
 hash = "b841896b2e275a2731926439bd8b4aaa43f858496c28d62a9dee8f732b50fee7"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
 hash = "5b9ce5e63b170ef8aa3a1d0a8b548a63c21d90677b4b874e4cd3c6972ca2f2ed"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/general.toml"
 hash = "0c47c3b80058e35130a3637bba0ef205b3ef9f2fac7d574960109d2d46749960"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
+preserve = true
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -588,7 +600,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "da3b03e255132314afafbf08a38c81124edb55a2a351db9b2d14522285db07ed"
+hash = "ed30f88535e76ce3b6a591d349fc82152a53245e56db0b0ed7a8b8f7371f5140"
 metafile = true
 
 [[files]]
@@ -633,7 +645,7 @@ metafile = true
 
 [[files]]
 file = "mods/drink-and-stretch.pw.toml"
-hash = "eef0de692da85e57e6d2b9fd0955b69ea01e907674e25cbc10e5b292902e12a3"
+hash = "5a39de5b21599e37105e86f7938beaa5c9029f686b94adc3baf9b0ee91f0688e"
 metafile = true
 
 [[files]]
@@ -643,7 +655,7 @@ metafile = true
 
 [[files]]
 file = "mods/durability-tooltip.pw.toml"
-hash = "91044869b5c597936f6841e23975c4a5082a6f7f7faf0d151a5b1a491d4ffc5f"
+hash = "a51bff1cc2d0aba11cbe0e824e50be62cd174f5108ae274b84f31b6ec40d8433"
 metafile = true
 
 [[files]]
@@ -733,7 +745,7 @@ metafile = true
 
 [[files]]
 file = "mods/equipment-compare.pw.toml"
-hash = "43279223cb39ac43f55d037f24b06f78bd8258903dac80bd1db547f25124232a"
+hash = "18d842d6217b96b00b95cb2f137e257a78604ad312504865ddcb945d76a4b336"
 metafile = true
 
 [[files]]
@@ -868,7 +880,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersivethunder.pw.toml"
-hash = "ebf8d50e6f4302cef6addcded11b9d219e789663684235f3e8393c6b55596980"
+hash = "1ac6ea05972dbb0fd7eac08a5ab191d806254260cc60d4c8c614483e7c9427c9"
 metafile = true
 
 [[files]]
@@ -903,7 +915,7 @@ metafile = true
 
 [[files]]
 file = "mods/keybind-atlas.pw.toml"
-hash = "a5dcfba78be2d6c0210eb54de8405c9f0e5c1309d057e255593cf2e507668768"
+hash = "eccbdecb35011d3e2d9402a09535c077b9f6b08ddaaf810532a7086f5d477741"
 metafile = true
 
 [[files]]
@@ -1023,7 +1035,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-overlays-updated.pw.toml"
-hash = "a9b5d9fb791c757bcc59b20d0cf3b1fc42f026feb7514c7ce59ee43726f3366d"
+hash = "84301d1dd8a2d2eaa221c80a8d1fefa621b1fbc221f5f8e669701e5ec6aca662"
 metafile = true
 
 [[files]]
@@ -1033,7 +1045,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "5fe604c784da2bd19699aedd98e815e51031c699888c0422273087245be965bb"
+hash = "8edee1cef67036cd699a9f32ce52ad26a37b0fe766fb8193d3f81b1dc8ba3607"
 metafile = true
 
 [[files]]
@@ -1063,7 +1075,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "e27156a428fa24b0ddb6d8765d08727469cc92af038b83d8ecce1a5ea30baf6c"
+hash = "c8556298e14bd852cae5b24eaca7037a446ad351ca793d7e8e144e4e10be451d"
 metafile = true
 
 [[files]]
@@ -1088,7 +1100,7 @@ metafile = true
 
 [[files]]
 file = "mods/pf-neoforge.pw.toml"
-hash = "1ef7ce6d5fe6e584914680f5463508996f0dd1c2bdbc051b8b3b050c85e134ff"
+hash = "f91d1ea9928244209ce5fe3f3c8657b1046bbb430ceadcae0bf3a0753aa82fe4"
 metafile = true
 
 [[files]]
@@ -1238,7 +1250,7 @@ metafile = true
 
 [[files]]
 file = "mods/smooth-swapping.pw.toml"
-hash = "368cd20e0eaaa983aa1335a2d15a8a20c4e7c5e84c6ca1b638ee0145211a672e"
+hash = "896b338b0a59e377ebef0c749d1fdfb8896d45a83189f41d6953f1394d7b77ba"
 metafile = true
 
 [[files]]
@@ -1303,12 +1315,12 @@ metafile = true
 
 [[files]]
 file = "mods/spyglass-improvements.pw.toml"
-hash = "0e949a8a868da214cd46c83a45b00662d31922cd2420b69596664b5e17346773"
+hash = "0dd8382e482c8cecbe8154d84fb1dfe43a8aa381bedd046ce84559935e38cf5f"
 metafile = true
 
 [[files]]
 file = "mods/srdp.pw.toml"
-hash = "c40cd6e94191418cc6f334ffc37d55f09064ab19623ea119b2e74c9688d82109"
+hash = "47b31966cefbce7b3941a608c124c3708a286619d94b4fb10ce940c6b9adf13c"
 metafile = true
 
 [[files]]
@@ -1368,7 +1380,7 @@ metafile = true
 
 [[files]]
 file = "mods/toast-control.pw.toml"
-hash = "29d1e04030fcbdad4ee91eb9bc0b0d6b8907ffe967c9bd0543e8bb7e3dab5282"
+hash = "370ac6290afcf650c5e48cc944f78532a8e7947efa75baf879eab940653c40ba"
 metafile = true
 
 [[files]]

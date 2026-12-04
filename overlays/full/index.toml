@@ -3,46 +3,57 @@ hash-format = "sha256"
 [[files]]
 file = "config/ambientsounds-client.json"
 hash = "e99ab5c27f616381d5eaccaafc470d6671d291f14fcd5429de404e2f746ab5d5"
+preserve = true
 
 [[files]]
 file = "config/firstperson.json"
 hash = "cb3ae019112a4b8b5e171604ce6f8a3cbf1990df5589b691443995b30ea58839"
+preserve = true
 
 [[files]]
 file = "config/livinghorizon.json"
 hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
+preserve = true
 
 [[files]]
 file = "config/particlerain/config.json"
 hash = "bcc56089ff1b8d6574218518e43d1eb4da20fd76388ff726549758e1131825a1"
+preserve = true
 
 [[files]]
 file = "config/particlerain/particles.json"
 hash = "e2b9ae5a48930d6dde19300c4968fafef7f5f20d444ad1c91598a1a61a304be7"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
 hash = "6af3e384eee6e8543031142cd793c6be43a5c7c82574a656fe9c63ea8685f2c8"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
 hash = "40d29e8114daf50be17c36c583fe2d3ad27e2a1427cea54987b5ec230e6a508c"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/general.toml"
 hash = "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
+preserve = true
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "dc260876d7ca832f27f253648bf7769c01ab8b16fb6a43972b81fcffc8c836be"
+preserve = true
 
 [[files]]
 file = "mods/ambient-environment.pw.toml"
