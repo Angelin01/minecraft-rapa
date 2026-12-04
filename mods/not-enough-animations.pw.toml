@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "First-person animations for third-person view"
 
 [download]
 url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/f9RkhlA0/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar"

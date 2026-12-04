@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Keyboard overlay showing what every key does"
 
 [download]
 url = "https://cdn.modrinth.com/data/fokFjwwh/versions/r5GwaT7L/KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar"

@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Extra mouse shortcuts for moving items in inventories"
 
 [download]
 url = "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"

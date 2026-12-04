@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Crosshair that changes with what you're doing"
 
 [download]
 url = "https://cdn.modrinth.com/data/ZcR9weSm/versions/RShcBQz5/dynamiccrosshair-9.11%2B1.21.1-neoforge.jar"

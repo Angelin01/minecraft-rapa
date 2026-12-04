@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Reminds you to drink water and stretch, sometimes rudely. Disabling it makes the pack author sad :("
 
 [download]
 url = "https://cdn.modrinth.com/data/v6aXir3X/versions/B7mmpgiw/drinkandstretch-neoforge-1.21.1-1.0.1.jar"

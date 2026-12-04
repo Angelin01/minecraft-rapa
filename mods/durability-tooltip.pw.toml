@@ -2,6 +2,11 @@ name = "Durability Tooltip"
 filename = "durabilitytooltip-1.2.0-neoforge-mc1.21.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+description = "Shows durability numbers in item tooltips"
+
 [download]
 url = "https://cdn.modrinth.com/data/smUP7V3r/versions/lVrBx0o4/durabilitytooltip-1.2.0-neoforge-mc1.21.jar"
 hash-format = "sha512"

@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Custom entity textures from resource packs, needed by Fresh Animations"
 
 [download]
 url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/1DVPB3a4/entity_texture_features-7.2.7-1.21-neoforge.jar"

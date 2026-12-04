@@ -3,95 +3,106 @@ hash-format = "sha256"
 [[files]]
 file = "config/ambientsounds-client.json"
 hash = "e99ab5c27f616381d5eaccaafc470d6671d291f14fcd5429de404e2f746ab5d5"
+preserve = true
 
 [[files]]
 file = "config/firstperson.json"
 hash = "cb3ae019112a4b8b5e171604ce6f8a3cbf1990df5589b691443995b30ea58839"
+preserve = true
 
 [[files]]
 file = "config/livinghorizon.json"
 hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
+preserve = true
 
 [[files]]
 file = "config/particlerain/config.json"
 hash = "bcc56089ff1b8d6574218518e43d1eb4da20fd76388ff726549758e1131825a1"
+preserve = true
 
 [[files]]
 file = "config/particlerain/particles.json"
 hash = "e2b9ae5a48930d6dde19300c4968fafef7f5f20d444ad1c91598a1a61a304be7"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "4c96d4fbf7d2886e5cb40fac16a0af76a1288a64eafd6378284af0a8489d62c7"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
 hash = "6af3e384eee6e8543031142cd793c6be43a5c7c82574a656fe9c63ea8685f2c8"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
 hash = "40d29e8114daf50be17c36c583fe2d3ad27e2a1427cea54987b5ec230e6a508c"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/general.toml"
 hash = "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f"
+preserve = true
 
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
+preserve = true
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "dc260876d7ca832f27f253648bf7769c01ab8b16fb6a43972b81fcffc8c836be"
+preserve = true
 
 [[files]]
 file = "mods/ambient-environment.pw.toml"
-hash = "ce347bb66818bb6cb9f23b6a8c3ba805c7d24e45f9c57ceb87cd0dc1f9cce2fa"
+hash = "ba813aa7540a10c5d3d433c6c6bc37f3993810c184c42688ee9a479b4ff07ca3"
 metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "27b22b995c2d58b3730324b46fd677f46afd2af92b37a8aad46b81f7630fbcae"
+hash = "143787d672247e51de787c6c4421ba0041b24c4bc08e05c3e92e235f0227e613"
 metafile = true
 
 [[files]]
 file = "mods/dynamiccrosshair.pw.toml"
-hash = "7b3399022db97d5e219bd3d8d8a4d489e1357cb3cf71a41ce8f3946089441fa1"
+hash = "d8722eea1b576a33e27b1aa68c378d2289683ffa78e7305cb5c6afb7883a895f"
 metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "0c5a0e89c178c0b792f11b1e691f66eec6d32f85d4fbfc4aa0d6137e33123264"
+hash = "9e8cb0deae23d15b0c7ea414ac8f006f9fb4c2159b2ec0a2228fbfec9041b1c9"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "7464ecaa33fce3f2462a0eb75e5257d9c13b0c4cdfa0cf4b36b9f7b7fdd01f5b"
+hash = "18b6c0bb493c28a1fb8fdc947d0ecc07041dee63e999ba6696c6de52c179a233"
 metafile = true
 
 [[files]]
 file = "mods/first-person-model.pw.toml"
-hash = "a378b93be95a223e2b44b187d1624451f61ad0a883af0b25d41391e75e85af4b"
+hash = "8a740fcfd54da3d18ccc70376da9b5209cd21049dd0ef1bdfad438ee2da9deb2"
 metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "f0baf3fbbb3d307bb9bf52f047973b7d6cfe981694c76b64c7c5085e19a96625"
+hash = "a7bfb8d1e170f33831fdb382978c89761a0b9439dc7746aeb5e987c7a8906e56"
 metafile = true
 
 [[files]]
 file = "mods/living-horizon.pw.toml"
-hash = "344c8c374aea139c08dd91f559bbc69a49205ad14918b219aee8ec5edfc1c965"
+hash = "670b6360a0aec6da6d0b34a38b7ec7bf660b213f749292bce068b5f9ad1a4420"
 metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "5a91a3d12946bd88686920cfaa7fb202c5f0c4bb034e39a280b2f1657e9630e6"
+hash = "2603b87e54340151681eb46ff3ae93f6fecbff2c474ebaa365da21e78dc236de"
 metafile = true
 
 [[files]]
 file = "mods/shoulder-surfing-reloaded.pw.toml"
-hash = "6ae1f2a68ba812e45f92f980a4e3d6310d48b7c1375f51ff74adc3f5d60cde5e"
+hash = "6ef5a826012499a1f0865d4a34b2a432d08a4eea3f426a6d169bc113f846074e"
 metafile = true
 
 [[files]]

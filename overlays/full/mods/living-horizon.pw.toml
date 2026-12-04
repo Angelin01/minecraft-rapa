@@ -2,6 +2,11 @@ name = "Living Horizon"
 filename = "livinghorizon-0.18.0-mc1.21.1-neoforge.jar"
 side = "both"
 
+[option]
+optional = true
+default = true
+description = "Keeps players and mobs visible past your render distance"
+
 [download]
 hash-format = "sha1"
 hash = "6c13a384b627c2690098f42a4aa1e1ab56561170"

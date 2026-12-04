@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Zoom key and spyglass tweaks"
 
 [download]
 url = "https://cdn.modrinth.com/data/Z6ykjRlM/versions/F2s6rUr5/spyglass_improvements-1.5.7%2Bmc1.21%2Bneoforge.jar"

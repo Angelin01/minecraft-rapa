@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Borderless fullscreen window"
 
 [download]
 url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/fmf8ZA2N/cwb-5.0.0%2B1.21.0.neoforge.jar"
