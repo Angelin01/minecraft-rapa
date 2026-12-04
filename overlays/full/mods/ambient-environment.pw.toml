@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Extra ambient effects in the world"
 
 [download]
 url = "https://cdn.modrinth.com/data/DyTvM1dv/versions/N7jam3SN/AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar"

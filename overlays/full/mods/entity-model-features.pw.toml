@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Custom entity models from resource packs, needed by Fresh Animations"
 
 [download]
 url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/197m3VoU/entity_model_features-3.3.12-1.21-neoforge.jar"

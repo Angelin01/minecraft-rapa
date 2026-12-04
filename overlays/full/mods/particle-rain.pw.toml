@@ -1,6 +1,11 @@
 name = "Particle Rain"
 filename = "particlerain-4.0.4+1.21.1-neoforge.jar"
-side = "both"
+side = "client"
+
+[option]
+optional = true
+default = true
+description = "Particle-based rain, snow and dust"
 
 [download]
 url = "https://cdn.modrinth.com/data/nrikgvxm/versions/DW2m22Qi/particlerain-4.0.4%2B1.21.1-neoforge.jar"

@@ -2,6 +2,11 @@ name = "Presence Footsteps (NeoForge)"
 filename = "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+description = "Footstep sounds that depend on the material underfoot"
+
 [download]
 url = "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
 hash-format = "sha512"

@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Animates items moving around inventories"
 
 [download]
 url = "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar"

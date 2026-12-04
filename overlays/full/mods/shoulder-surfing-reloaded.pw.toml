@@ -5,6 +5,7 @@ side = "client"
 [option]
 optional = true
 default = true
+description = "Over-the-shoulder third-person camera"
 
 [download]
 url = "https://cdn.modrinth.com/data/kepjj2sy/versions/ESA9aXtk/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar"
