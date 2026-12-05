@@ -301,6 +301,10 @@ file = "kubejs/server_scripts/explorers_compass.js"
 hash = "160faeeb13a4b56b62bd75e6a54ec6e67d1fbb2dfb78e78f8b6f9e542533109f"
 
 [[files]]
+file = "kubejs/server_scripts/lootjs.js"
+hash = "f051a0b40c4885b4afcc71e4369107d244a4a20c9884f3b7279d88dea933001b"
+
+[[files]]
 file = "kubejs/server_scripts/map_atlases.js"
 hash = "af547883e00b09835eb3e4e11ec48c3038d08fb6caeb2befe5f40b6eac32564d"
 
@@ -993,6 +997,11 @@ metafile = true
 [[files]]
 file = "mods/loot-integrations.pw.toml"
 hash = "bb7fdcba7059fac083d4b8f74cfc2f6d5893a19465709424b545cc5982f995b6"
+metafile = true
+
+[[files]]
+file = "mods/lootjs.pw.toml"
+hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
 metafile = true
 
 [[files]]
