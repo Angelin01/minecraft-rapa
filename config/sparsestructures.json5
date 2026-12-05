@@ -1,0 +1,75 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+{
+  // this is the main spread factor (default is 2)
+  //
+  // tips: a spread factor can be a decimal number (such as 1.5)
+  //       a spread factor of 1 means all structure's placements are not modified (useful if you want to use only custom spread factors)
+  //       a spread factor above 1 means all structures are rarer
+  //       a spread factor below 1 means all structures are more common
+  //       a spread factor of 0 disables all structures entirely
+  "spreadFactor": 2.5,
+
+  // Some structure mods/datapacks do not specify a custom salt or use the same salt for all their structures, which might cause structure overlap.
+  // Enabling this is supposed to reduce this phenomenon, as all structure sets will have their own salt, hashed from their id.
+  // If unsure, leave this enabled.
+  "idBasedSalt": true,
+
+  // this is a list of custom spread factors
+  "customSpreadFactors": [
+    // Villages, only mildly rarer than the old global 2
+    { "structure": "minecraft:villages", "factor": 2.2 },
+    { "structure": "nova_structures:villages_birch", "factor": 2.2 },
+    { "structure": "nova_structures:villages_jungle", "factor": 2.2 },
+    { "structure": "nova_structures:villages_swamp", "factor": 2.2 },
+    { "structure": "repurposed_structures:villages_overworld", "factor": 2.2 },
+    { "structure": "repurposed_structures:villages_mushroom", "factor": 2.2 },
+    { "structure": "repurposed_structures:villages_nether", "factor": 2.2 },
+    { "structure": "towns_and_towers:towns", "factor": 2.2 },
+    { "structure": "lios_outlandish_villages:spiral_tower_village", "factor": 2.2 },
+    { "structure": "lios_outlandish_villages:spiral_tower_village_sea", "factor": 2.2 },
+    { "structure": "ribbits:ribbit_village", "factor": 2.2 },
+    { "structure": "aether_villages:aether_villages_structures", "factor": 2.2 },
+    { "structure": "skyvillages:skyvillage", "factor": 2.2 },
+    { "structure": "tf_dnv:twilight_village", "factor": 2.2 },
+    // Fluff that looks samey up close, much sparser
+    { "structure": "nomansland:desert_wells", "factor": 3 },
+    { "structure": "nomansland:desert_ruins", "factor": 3 },
+    { "structure": "ecologics:desert_ruins", "factor": 3 },
+    { "structure": "nova_structures:wells", "factor": 3 },
+    { "structure": "nova_structures:wild_ruin", "factor": 3 },
+    { "structure": "supplementaries:road_signs", "factor": 3 },
+    { "structure": "mes:ruined_pillar", "factor": 3 },
+    { "structure": "nullscape:rift", "factor": 3 },
+    { "structure": "nullscape:dragon_skeleton", "factor": 3 },
+    // Already rare by design (base spacing 120+ chunks), so the global factor would make them near-mythical
+    { "structure": "nova_structures:shrine_tower", "factor": 1.5 },
+    { "structure": "repurposed_structures:ancient_cities_nether", "factor": 1.5 },
+    { "structure": "repurposed_structures:monuments_nether", "factor": 1.5 },
+    { "structure": "repurposed_structures:mansions_overworld", "factor": 1.5 },
+    { "structure": "nova_structures:illager_hideout", "factor": 1.5 },
+    { "structure": "nova_structures:trident_trial_monument", "factor": 1.5 },
+    { "structure": "repurposed_structures:ancient_cities_overworld", "factor": 1.5 },
+    { "structure": "nova_structures:conduit_ruin", "factor": 1.5 },
+    { "structure": "repurposed_structures:cities_overworld", "factor": 1.5 },
+    { "structure": "repurposed_structures:bastions_overworld", "factor": 1.5 },
+    { "structure": "repurposed_structures:strongholds_nether", "factor": 1.5 },
+    { "structure": "nova_structures:remnants", "factor": 1.5 },
+    { "structure": "repurposed_structures:mansions_mangrove", "factor": 1.5 }
+
+    // add the structures you want to modify in the format:
+    // (don't forget to remove "//", and use dots for decimal numbers)
+    //
+    // {
+    //     "structure": "namespace:structure_name",
+    //     "factor": number
+    // },
+    //
+    // where "structure" is a structure_set or the name of a structure
+    // /!\ if you put the name of a structure, all structures in its set will be modified
+    // (example: "minecraft:village_plains" will modify all structures in the "villages" set)
+    // see https://minecraft.wiki/w/Tutorials/Custom_structures#Structure_Set for more info
+    //
+    // tip: you can dump all structure sets in a file by running the custom command /dumpstructuresets
+    // tip: the same spread factors rules apply here (set to 0 to disable said structure)
+  ]
+}

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d66bb7f1c547aba07fb64c952992802a854f8a7ac2a231708adac6adca35bd17"
+hash = "8458ca801bbd6994fd5c9bc81871127c0fa3e1e399a80d42a918ee2350ec4e15"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -168,6 +168,10 @@ file = "config/solonion.json"
 hash = "f755344c9f1d88bf443a30c8d252064fb7f1b5a86b3062d6f62b6d3051c10843"
 
 [[files]]
+file = "config/sparsestructures.json5"
+hash = "7c08e4e14a67b5efeeaf33e83291b1b7c33b1757c6defd1357221f0713f3dd2a"
+
+[[files]]
 file = "config/spawnermod.json"
 hash = "94fb6ce899b801534d7eb77bcc91e6f5d7cde1443c79ec466819f18a18775466"
 
@@ -223,6 +227,10 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "32cc0db466f6288a36c07c4bb970deba2bde2fb71659911f59557774a38b6c2d"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
 file = "kubejs/data/coffee_delight/neoforge/biome_modifier/add_coffee_bush.json"
@@ -281,8 +289,268 @@ file = "kubejs/data/kubejs/loot_table/endrem/witch_eye.json"
 hash = "f6068c8561be2856e3be12008ad6b66fe957feee102bfcfa86c784c11a168b00"
 
 [[files]]
+file = "kubejs/data/larion/worldgen/density_function/overworld/temperature/sine.json"
+hash = "5f9495aff72b7c7a9ef5e2e09111eae869df4c5488389ecdc8d449e2b5a40839"
+
+[[files]]
+file = "kubejs/data/larion/worldgen/density_function/overworld/vegetation.json"
+hash = "270223121f3630fa152f990c8f87b30718c51ad1631a89f411c3e6630b2f32c5"
+
+[[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
 hash = "028e414221f51662fc6991b345ebaa21a48c854699688ef01fdcf2111f9a8921"
+
+[[files]]
+file = "kubejs/data/skyvillages/worldgen/structure_set/skyvillage.json"
+hash = "2befb0c8e536bac51661143d54a1b27aceb4a41560ee9ec955962910198eab12"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/misc/desert_chillzone.json"
+hash = "46b911a8080d43fd031e27f4aa70629a4469157c28814d6b1d14d73240c57f16"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/misc/desert_giant_torch.json"
+hash = "c81ff80b8b71a1c07a9063eb0c5c9a759af72ac71432ca5b88b03c0840d18cb8"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/misc/desert_ruins_0.json"
+hash = "b79114a9221fa75f35dcf13aec768c944b1ee9c30a08af5d97066e46e53bb2c9"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk.json"
+hash = "30f731e5c4f50a795de6325572d61d11a0e52b3973790e1e95c60dbea3dbc113"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_creeper.json"
+hash = "9086dc5ac6d1d7b1428b4d280efcd17a2285a08730d6dbbba7a86647f88bc8a0"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_rare.json"
+hash = "820458fe91da804ef0dc63deb4e9e2e26c78550085799ae6fac17d9d0a52b943"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/obelisks/desert_obelisk_ruined.json"
+hash = "4475650cdf2eb31e3cd12519ea71a07f7679664234b2f9599f044f9e6c55a7b6"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_lg.json"
+hash = "78436922c2e35d3a718f56e08d1ddeeb52954ea6d8435f9a936f7b1e5c43a41a"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_md.json"
+hash = "d1c723fc08180add6bc2d6404c669dcee37484c8866f559044491a00a1271d06"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_dry_well_sm.json"
+hash = "a031682b80f4dc0e182fa0e3d75e56646455f4bc1cefe231e68d8e9d61a1d998"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_lg.json"
+hash = "03f07781c8e7a2e3f799ac4cb7c0e9a02828cac2c44525977675bc921b35c137"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_md.json"
+hash = "7996fa3f68f388e35a1b4d9cb898e04c9230d54564b7b2dc428b15f31e1eda17"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_well_sm.json"
+hash = "4ddd5e1f68cd50657f8179ffa5a9f9edc3406696577ea0af2b5280977e7566d3"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_lg.json"
+hash = "30ead5ccd01d796e261dc4631760adc694ae6b12bebfd65739c1948f7913094c"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_md.json"
+hash = "e78934611f1e1b44d76318a49db12610d8603011618b9d09e23ae177d1f6370f"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/desert/wells/desert_wishing_well_sm.json"
+hash = "2de184479fa1e40dd3633acfce2eb6c3b04f668076020d7518839caa73e75381"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_0.json"
+hash = "55ea1888cfcce38fd6902daae82e5889cf1e444f880782184476fe9e44981176"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_1.json"
+hash = "0d99987f2da1dc911c7c3115281f7e0de6a078659eacd8b531dd971c98725dea"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_10.json"
+hash = "6cf1e0217dc34ab8911b059fc2c028a3ddffc731eb47c8b0708afa8ed8581c4b"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_2.json"
+hash = "5b1fee7d6f09902817391f6cd77fe1872ef3f777eb2ab07d1d9c995a01c96f0b"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_3.json"
+hash = "b4a61ae150f71792cab650480a8e0cdcb7babd9cc02822f4a8dfdfcaa8f95635"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_4.json"
+hash = "c305364f168048a1d60ac610c8bd85b657c3c4a79baa98dd05a72da25374eec0"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_5.json"
+hash = "f7c2d878ba0fc488ff610a9cd4219606fd0a69301c82df2993270e88d6ee6333"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_6.json"
+hash = "e0d1a6669fd95e1167a1d2e3c109a8d613468153e40dd03162f58315c0ad0c69"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_7.json"
+hash = "4ed60e53f997981e05863d1cba5e0c3137b4e2a9eb91cc1e02b721ba1a11ad48"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_8.json"
+hash = "27725798730e1971b8d417aa767c55f23d535d77c6dd283002395f0584c68dae"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/arches/swamp_arch_9.json"
+hash = "eb9feb61856d40322461e4e03bd961b5dd127b446c2a92e9feb65698c9fc6815"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_0.json"
+hash = "2ae3b294cd1a2fb7790c59ddc2ecbbeef3382fdd40b856a813c5643e41735c97"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_1.json"
+hash = "72324401ed1a1c5c116cb2e692cbfacb4f16a64079bcd7f876b50696506e6129"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_2.json"
+hash = "cf130705f9f69a1fdc2340f0b93808f0ec77c4e5c830230eb9ab88104ce1b681"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_3.json"
+hash = "50530bc50e43fe080b9f4663b6a6e73e1b37a5bac67a5fdebcb93499f9a7d564"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_4.json"
+hash = "3645288993b18a1f063620114170daccde9e692a639878b6bf822c9b6641f5d7"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_5.json"
+hash = "e38877e801a87b11bc6f645bc11a4ebc99edd3f3e075af4658276a0a6dd35667"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_6.json"
+hash = "e2d00ba2f8430734cccbbfbed1d92fd5e2856d2d82ce3921f801d3565ca1f8cc"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/cubbies/swamp_cubby_7.json"
+hash = "72f16b5d2592dc488b28ee217902f717f3e968ece258fc94b3f40ae1cde04572"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_0.json"
+hash = "15dd7a7250ab7d3bcad818ccc8f152cc847888634866b26869d197b862318610"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_1.json"
+hash = "e5a13a5806470e2a5d4860e5f24416e8e51620588003df664dc546b68cb4a6fe"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_10.json"
+hash = "fbefd75acc919986080f5684cfdc2d29b64de9e9157e6d68dda27f6f9e97bab3"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_11.json"
+hash = "ad29ccafc9e153ef9b6f39102364c775d2972b8fe518c110450c04f4f52f824e"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_12.json"
+hash = "2cff808131da5d4c39f38ff8324ec0f9b9bef56748965b5ba16317193285f042"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_13.json"
+hash = "090dcdfbadccb4d2da1c6b0329a3bd48dc2746dfff9defb12779d58addb30484"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_14.json"
+hash = "8cc5ba032645989c78f6d56a73f2d4bb2779a63e1149ac7f8a7e9fd8cda0e68e"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_15.json"
+hash = "f268cc5b897b048b57b47820f00fffffc5014c83e2a66b4e2dbb7011e9fbbc4f"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_16.json"
+hash = "0db2525e1177c8400b7b49d3e65e3e0debc411887fd721ab98aac45e662f5341"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_17.json"
+hash = "d11db888510b014df9d4a57692a5bfa68a606f32fa9691e1af8f532bf78bd58e"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_18.json"
+hash = "73fe040fda600d41c52d7496a41f8ca726124e0c774cfc8c92d7f74572649995"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_19.json"
+hash = "f9d17797fd3fabeb5456b1ae5c70d12d980e21c6ee761bf8d89e67f14c4aa95a"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_2.json"
+hash = "399a5737a5494472f26c8593193d12369a7944d1a5dcaebe35e6e226fab13576"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_20.json"
+hash = "ae2e305fd0e163c84be84d7c7afba914c80498ec992634679f0c625f4865183f"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_21.json"
+hash = "11be94a2a7dc3ff8e60f58b1e0804c0dd89f94a57972e80093215027c5224319"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_3.json"
+hash = "2e84b4fd90e179a25a5fc44f39ffc405b57a675da51b204c90338ecc2e4c8814"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_4.json"
+hash = "dcc44d9c12794d7872c4c553e8c0fb72e2828149c6ae37c6fded4f3334807e4c"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_5.json"
+hash = "1e7fdf5c7583aeabbd5906b9f47d08879e4b637a5353cf6cc7b5223e28649c1a"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_6.json"
+hash = "a8d9b2a0fb6b6f125f1d278df48313ce14c3253405a9cde0734ae24fbe2c0ef7"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_7.json"
+hash = "2919aa4d2492d94f6128f8f1de1a08c278d48b7aadad8324c8f8bc190abbf655"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_8.json"
+hash = "bfd4a027f8f1ce484637a786105f98f337c9e12ba2483e7abf19a8112c0ca213"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/double_arches/swamp_double_arch_9.json"
+hash = "b3e5789e361aa981187046e021d45d9c5413792d8bceb5187de363fcb997c7fa"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/misc/swamp_church.json"
+hash = "be04043e5d9b168c00bf6b4615f45242251552b0dc54455aa126ab14ba5b54e5"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/misc/swamp_ogre.json"
+hash = "498526f5b5265e882a0ba216d7a9cbc696c3c2b8540f9b823d02dfc8f157e66c"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_0.json"
+hash = "673f33d1cf3aab6e366188120533fb208a68b0ab9a039303cb58ab27b5d2c294"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_1.json"
+hash = "95b92327ffb5874cabbd0d39b39629789a20e39e89a8d5adb0f208ddb8444159"
+
+[[files]]
+file = "kubejs/data/yungsextras/worldgen/placed_feature/swamp/pillars/swamp_pillar_2.json"
+hash = "675b85a1ad5ef281acae217d48b5cfd51cd45486732f2d23c03ac1fff4471859"
 
 [[files]]
 file = "kubejs/server_scripts/aeronautics.js"
