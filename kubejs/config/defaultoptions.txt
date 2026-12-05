@@ -1,0 +1,12 @@
+ao:false
+enableVsync:false
+entityShadows:false
+graphicsMode:0
+maxFps:80
+mipmapLevels:0
+renderClouds:"false"
+renderDistance:5
+simulationDistance:8
+fov:0.375
+guiScale:3
+soundCategory_music:0.5

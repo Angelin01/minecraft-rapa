@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "d66bb7f1c547aba07fb64c952992802a854f8a7ac2a231708adac6adca35bd17"
+
+[[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
 hash = "0ce694b7842011f30705cbadc1140a105e15eabe5983dd62605d82e57fefd201"
 
@@ -151,6 +155,10 @@ hash = "f990f62a3f3fe1dfe1f9382218930bb725391313b557e4e660611912281586f2"
 preserve = true
 
 [[files]]
+file = "config/sodium-options.json"
+hash = "997db8650dee0a54493351af6fadeaa3ff29847079e03c0cad400e9688ffcade"
+
+[[files]]
 file = "config/solonion-client.json"
 hash = "3b25083488df1b392b417e202ade95037aee601ff4a564067c2b1d67fff60aa0"
 preserve = true
@@ -211,6 +219,10 @@ hash = "6d535640241e49b0ddf21aa50bf36629c79b465fb07532f07edf9f1bf6f375c6"
 [[files]]
 file = "kubejs/client_scripts/endrem.js"
 hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
+
+[[files]]
+file = "kubejs/config/defaultoptions.txt"
+hash = "32cc0db466f6288a36c07c4bb970deba2bde2fb71659911f59557774a38b6c2d"
 
 [[files]]
 file = "kubejs/data/coffee_delight/neoforge/biome_modifier/add_coffee_bush.json"
@@ -640,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
