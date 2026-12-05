@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "5d990d19fcb66dd80863764c3c10146153fcb4a6784e2d6dfbffcc61174bd3be"
+
+[[files]]
 file = "config/ambientsounds-client.json"
 hash = "e99ab5c27f616381d5eaccaafc470d6671d291f14fcd5429de404e2f746ab5d5"
 preserve = true
@@ -52,7 +56,7 @@ preserve = true
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "dc260876d7ca832f27f253648bf7769c01ab8b16fb6a43972b81fcffc8c836be"
+hash = "0906ac487d25bb80072cd27f3199c88562f5a3cc4e6fec50d6f1337800237d7f"
 preserve = true
 
 [[files]]
