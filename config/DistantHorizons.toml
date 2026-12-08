@@ -161,7 +161,7 @@ _version = 6
 				#
 				# False = DH will render a single layer of clouds, like vanilla Minecraft. 
 				# True = DH will render 3 layers of clouds at different heights.
-				enableMultiLayerClouds = true
+				enableMultiLayerClouds = false
 				#
 				# A comma separated separated list of dimension resource locations where DH clouds will render.
 				# 
