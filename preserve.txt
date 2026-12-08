@@ -1,0 +1,15 @@
+config/accessories.json5
+config/DistantHorizons.toml
+config/emixx/config.json
+config/loadingscreentips.json
+config/presencefootsteps/userconfig.json
+config/shouldersurfing-client.toml
+config/smoothswapping.json
+config/sodium-options.json
+config/solonion-client.json
+config/subtle_effects/blocks.toml
+config/subtle_effects/entities.toml
+config/subtle_effects/environment.toml
+config/subtle_effects/general.toml
+config/subtle_effects/items.toml
+kubejs/config/defaultoptions.txt

@@ -50,8 +50,37 @@ pw_all_root_last() {
     for dir in overlays/*/ .; do
         echo ">> $dir" >&2
         (cd "$dir" && packwiz "$@")
+        preserve_listed_files "${dir%/}"
         warn_shadowed "${dir%/}"
     done
+}
+
+preserve_listed_files() {
+    local dir=$1
+    if apply_preserve_list "$dir/preserve.txt" "$dir/index.toml"; then
+        (cd "$dir" && packwiz refresh)
+    fi
+}
+
+apply_preserve_list() {
+    local list=$1 index=$2 file changed=1
+    if [ ! -f "$list" ]; then
+        return 1
+    fi
+    while read -r file; do
+        if [ -z "$file" ]; then
+            continue
+        fi
+        if ! grep -qxF "file = \"$file\"" "$index"; then
+            echo "warning: $list lists $file, which $index doesn't have" >&2
+            continue
+        fi
+        if ! preserved_files "$index" | grep -qxF "\"$file\""; then
+            sed -i "s|^file = \"$file\"$|&\npreserve = true|" "$index"
+            changed=0
+        fi
+    done < "$list"
+    return $changed
 }
 
 add_resolving_deps_against_base() {
@@ -130,18 +159,16 @@ build() {
     sed -i -E "s/^(name = \".*)\"$/\1 ($name)\"/" "dist/$name/pack.toml"
     (cd "dist/$name" && packwiz refresh)
 
-    restore_overlay_preserve_flags "dist/$name/index.toml" "$@"
+    apply_preserve_lists "dist/$name/index.toml" "$@"
     (cd "dist/$name" && packwiz refresh)
 }
 
-restore_overlay_preserve_flags() {
-    local index=$1 o dir
+apply_preserve_lists() {
+    local index=$1 o
     shift
+    apply_preserve_list preserve.txt "$index" || true
     for o in "$@"; do
-        dir=$(overlay_dir "$o")
-        if [ "$dir" != . ]; then
-            copy_preserve_flags "$dir/index.toml" "$index"
-        fi
+        apply_preserve_list "$(overlay_dir "$o")/preserve.txt" "$index" || true
     done
 }
 
@@ -157,15 +184,6 @@ build_server() {
     sed -i '/^preserve = true$/d' dist/server/index.toml
     sed -i -E 's/^(name = ".*) \(full\)"$/\1 (server)"/' dist/server/pack.toml
     (cd dist/server && packwiz refresh)
-}
-
-copy_preserve_flags() {
-    local file
-    preserved_files "$1" | while read -r file; do
-        if ! preserved_files "$2" | grep -qxF "$file"; then
-            sed -i "s|^file = $file$|&\npreserve = true|" "$2"
-        fi
-    done
 }
 
 cmd=${1:-empty}
@@ -213,6 +231,7 @@ case "$cmd" in
     pw)
         dir=$(overlay_dir "${1:?overlay}"); shift
         (cd "$dir" && packwiz "$@")
+        preserve_listed_files "$dir"
         warn_shadowed "$dir"
         ;;
     pw-all)
