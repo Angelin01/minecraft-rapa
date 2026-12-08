@@ -153,7 +153,7 @@ build() {
         if [ "$dir" = . ]; then
             continue
         fi
-        rsync -a --exclude=/pack.toml --exclude=/index.toml "$dir/" "dist/$name/"
+        rsync -a --exclude=/pack.toml --exclude=/index.toml --exclude=/.packwizignore "$dir/" "dist/$name/"
     done
 
     sed -i -E "s/^(name = \".*)\"$/\1 ($name)\"/" "dist/$name/pack.toml"

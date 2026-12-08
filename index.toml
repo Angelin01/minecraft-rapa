@@ -2,7 +2,8 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "8458ca801bbd6994fd5c9bc81871127c0fa3e1e399a80d42a918ee2350ec4e15"
+hash = "68974c9e66795f7c843c4ba7c1d19e4672fe74c762137fa29e5c826df48595cb"
+preserve = true
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -146,7 +147,7 @@ hash = "8b78446211892a582dfce93b4a9a6adee469ec8f743a335fa7185514bb492b52"
 
 [[files]]
 file = "config/shouldersurfing-client.toml"
-hash = "ce63375562c364c2bfe36a8db602c99af77b1c6b19ae7486dd9412c195f389e1"
+hash = "799d8b1f4809acf530bf4052a222319907edb61e07f0616e4a9739528be10cbe"
 preserve = true
 
 [[files]]
@@ -157,6 +158,7 @@ preserve = true
 [[files]]
 file = "config/sodium-options.json"
 hash = "997db8650dee0a54493351af6fadeaa3ff29847079e03c0cad400e9688ffcade"
+preserve = true
 
 [[files]]
 file = "config/solonion-client.json"
@@ -227,6 +229,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "32cc0db466f6288a36c07c4bb970deba2bde2fb71659911f59557774a38b6c2d"
+preserve = true
 
 [[files]]
 file = "kubejs/config/web_server.json"
@@ -1055,6 +1058,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/farwheel.pw.toml"
+hash = "56e15371d291782f416a50ce2353c9bafa85f9788f2c652895938f14dc4ce107"
 metafile = true
 
 [[files]]
