@@ -108,6 +108,21 @@ hash = "2a0b09767a2e9009ba6f87b702e3020b014bda8e4dfeee3bbb897e365005ef41"
 preserve = true
 
 [[files]]
+file = "config/keybindatlas-client.toml"
+hash = "2bc8a8cd6ab87ba00cd1b17d2ed5afe318e9f6b7d10fde27d885c11add4a214b"
+preserve = true
+
+[[files]]
+file = "config/keybindatlas/sets/Alternate.json"
+hash = "7951e96b6450f33f01b391df71f1827959bff7c561d54a150ddbd9550fcf5bdd"
+preserve = true
+
+[[files]]
+file = "config/keybindatlas/sets/Default.json"
+hash = "cf8d9bd5eabe6d804378de2a0488c01bd55da7d7b39026e8aa4fbb3ba8ac7447"
+preserve = true
+
+[[files]]
 file = "config/loadingscreentips.json"
 hash = "2a0d9917bc516b301a9bfc38179769fea8253a42f23fb8d0d537de28c4f08229"
 preserve = true
@@ -228,7 +243,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "32cc0db466f6288a36c07c4bb970deba2bde2fb71659911f59557774a38b6c2d"
+hash = "ab01a351e9656f1d99c7a58de8b8e42eb3a0e67fa190a739b878151c6edc81b3"
 preserve = true
 
 [[files]]
