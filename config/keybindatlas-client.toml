@@ -5,7 +5,7 @@
 	# Range: 8 ~ 80
 	maxCompactKeybindTextLength = 32
 	legendCollapsed = false
-	selectedKeybindSet = ""
+	selectedKeybindSet = "Default"
 	selectedControllerSet = ""
 	controllerLayout = "PLAYSTATION"
 	categoryHelpVisible = true

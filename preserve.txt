@@ -15,3 +15,4 @@ config/subtle_effects/items.toml
 kubejs/config/defaultoptions.txt
 config/keybindatlas/sets/Default.json
 config/keybindatlas/sets/Alternate.json
+config/keybindatlas-client.toml
