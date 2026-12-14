@@ -2,7 +2,8 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "af62f5572e7894183618c91a216d9ad8f827802073068f2c0272cddc476c4dbc"
+hash = "c5516c1c77cb7f5e7099df07d107c6c39ce4d641a5450b44b2707c9bd9e5d782"
+preserve = true
 
 [[files]]
 file = "config/ambientsounds-client.json"

@@ -1,0 +1,13 @@
+name = "Farwheel"
+filename = "farwheel-1.0.0-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/67H8gDSI/versions/XuSEuNDE/farwheel-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "10a1ed41d8c7d1f2a8facadb606baa4161de8f7e9eeff0a9704725184d31f3f0904fa63a9370816d411339a31a46e51f86211474298cccf3163d2f250863d508"
+
+[update]
+[update.modrinth]
+mod-id = "67H8gDSI"
+version = "XuSEuNDE"

@@ -1,0 +1,12 @@
+config/ambientsounds-client.json
+config/DistantHorizons.toml
+config/firstperson.json
+config/livinghorizon.json
+config/particlerain/config.json
+config/particlerain/particles.json
+config/subtle_effects/blocks.toml
+config/subtle_effects/entities.toml
+config/subtle_effects/environment.toml
+config/subtle_effects/general.toml
+config/subtle_effects/items.toml
+kubejs/config/defaultoptions.txt

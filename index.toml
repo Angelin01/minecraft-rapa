@@ -2,7 +2,8 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "8458ca801bbd6994fd5c9bc81871127c0fa3e1e399a80d42a918ee2350ec4e15"
+hash = "e022a89e9c206fe6c03118c9bebe246879d3cea1723ad5f6d3845ba412f54640"
+preserve = true
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -146,7 +147,7 @@ hash = "8b78446211892a582dfce93b4a9a6adee469ec8f743a335fa7185514bb492b52"
 
 [[files]]
 file = "config/shouldersurfing-client.toml"
-hash = "ce63375562c364c2bfe36a8db602c99af77b1c6b19ae7486dd9412c195f389e1"
+hash = "799d8b1f4809acf530bf4052a222319907edb61e07f0616e4a9739528be10cbe"
 preserve = true
 
 [[files]]
@@ -157,6 +158,7 @@ preserve = true
 [[files]]
 file = "config/sodium-options.json"
 hash = "997db8650dee0a54493351af6fadeaa3ff29847079e03c0cad400e9688ffcade"
+preserve = true
 
 [[files]]
 file = "config/solonion-client.json"
@@ -227,6 +229,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "32cc0db466f6288a36c07c4bb970deba2bde2fb71659911f59557774a38b6c2d"
+preserve = true
 
 [[files]]
 file = "kubejs/config/web_server.json"
@@ -623,6 +626,11 @@ hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
 metafile = true
 
 [[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+metafile = true
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
 metafile = true
@@ -924,7 +932,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
+hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
@@ -1055,6 +1063,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/farwheel.pw.toml"
+hash = "56e15371d291782f416a50ce2353c9bafa85f9788f2c652895938f14dc4ce107"
 metafile = true
 
 [[files]]
@@ -1614,7 +1627,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
+hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]
