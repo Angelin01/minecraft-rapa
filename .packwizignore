@@ -9,3 +9,4 @@ agent/
 *.sh
 *.disabled
 preserve.txt
+assets/
