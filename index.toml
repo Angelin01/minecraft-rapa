@@ -1849,3 +1849,8 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "b3435caaa20494a120c2e3188cf18c091126f086f00fd1906f91d198f8207e1b"
+preserve = true
