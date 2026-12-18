@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "e022a89e9c206fe6c03118c9bebe246879d3cea1723ad5f6d3845ba412f54640"
+hash = "bffa724870637169a48adec4ffef89811e51586f74c41c7cfc863689d8fd410c"
 preserve = true
 
 [[files]]
@@ -164,6 +164,14 @@ hash = "8b78446211892a582dfce93b4a9a6adee469ec8f743a335fa7185514bb492b52"
 file = "config/shouldersurfing-client.toml"
 hash = "799d8b1f4809acf530bf4052a222319907edb61e07f0616e4a9739528be10cbe"
 preserve = true
+
+[[files]]
+file = "config/simplebackups-common-experimental.toml"
+hash = "d2306c8d7eb561b8a0040740e4de5c2af4c22d7df4a666f33ff06ff8ef581d3e"
+
+[[files]]
+file = "config/simplebackups-common.toml"
+hash = "2747962bec3f1f45fa3ec95d334197ee1e3ffbae29dd5b3b04744f62bb38bd45"
 
 [[files]]
 file = "config/smoothswapping.json"
