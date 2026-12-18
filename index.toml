@@ -230,14 +230,6 @@ file = "config/treephysics-common.toml"
 hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
 
 [[files]]
-file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "c4c666a5dd8d9aaeb827620cb7c2999e49e96190bb3ac763fcc07074d7ff706b"
-
-[[files]]
-file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
-hash = "6d535640241e49b0ddf21aa50bf36629c79b465fb07532f07edf9f1bf6f375c6"
-
-[[files]]
 file = "kubejs/client_scripts/endrem.js"
 hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
