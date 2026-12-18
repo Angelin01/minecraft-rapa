@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "e022a89e9c206fe6c03118c9bebe246879d3cea1723ad5f6d3845ba412f54640"
+hash = "bffa724870637169a48adec4ffef89811e51586f74c41c7cfc863689d8fd410c"
 preserve = true
 
 [[files]]
@@ -171,7 +171,7 @@ hash = "d2306c8d7eb561b8a0040740e4de5c2af4c22d7df4a666f33ff06ff8ef581d3e"
 
 [[files]]
 file = "config/simplebackups-common.toml"
-hash = "6d7898c258fc90aac382bd8b3a2fb476be118b8c464ed5abe057391815b916ca"
+hash = "2747962bec3f1f45fa3ec95d334197ee1e3ffbae29dd5b3b04744f62bb38bd45"
 
 [[files]]
 file = "config/smoothswapping.json"
