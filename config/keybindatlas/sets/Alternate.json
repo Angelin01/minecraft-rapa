@@ -886,7 +886,7 @@
       "modifier": "NONE"
     },
     "key.whisper": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.grave.accent",
       "modifier": "NONE"
     },
     "keys.eclipticseasons.main/debug": {

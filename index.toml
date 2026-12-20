@@ -114,12 +114,12 @@ preserve = true
 
 [[files]]
 file = "config/keybindatlas/sets/Alternate.json"
-hash = "7951e96b6450f33f01b391df71f1827959bff7c561d54a150ddbd9550fcf5bdd"
+hash = "43d67932eda4f20728b4504704132b3e0bf2e28bbe32d305ba09d7abebebb0be"
 preserve = true
 
 [[files]]
 file = "config/keybindatlas/sets/Default.json"
-hash = "cf8d9bd5eabe6d804378de2a0488c01bd55da7d7b39026e8aa4fbb3ba8ac7447"
+hash = "7bff68f384d7e079bbd89529eebf81cfce143e5f5dd6f0cbb233201c5ff2c9ba"
 preserve = true
 
 [[files]]
@@ -239,7 +239,7 @@ hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "029d2648e29b36e77319b7d953493f7b1162deb0119dce47d8abe21bf24b716a"
+hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
 file = "kubejs/client_scripts/endrem.js"
@@ -247,7 +247,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "ab01a351e9656f1d99c7a58de8b8e42eb3a0e67fa190a739b878151c6edc81b3"
+hash = "683830fc9e6f0eba86a4b458874f2fd5f0969dbae501ffd399589ccf6da26c4c"
 preserve = true
 
 [[files]]
