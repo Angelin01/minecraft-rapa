@@ -242,6 +242,42 @@ file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "c4c666a5dd8d9aaeb827620cb7c2999e49e96190bb3ac763fcc07074d7ff706b"
+
+[[files]]
+file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
+hash = "6d535640241e49b0ddf21aa50bf36629c79b465fb07532f07edf9f1bf6f375c6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "a14ce24997f0bf917d914a9ccfa0a0a2ce363bfd98cadc9a03a9baacdfa59d6b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "f2635ef59c86724639f07776cd78df87631e5edcca1a3b266e22aa209c8d479e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "4462a15a07a8fb9f4ca47d595d0a4eaea73adb1d2696114e66895a0bbceee4d2"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "ccaa640e71bdd7ede3702ae6a978fd1c4239d544fd150f9f999be4bad36ab4be"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "9f2318953d7d244d57625f2d14967b43e3f4d58cf6a1324247a0cf69a32e02b9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "bd56734ea236efdc771d92fc629b131b2add75ff2aa5eead74127ca66887e020"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
+hash = "24ae806324a89086e21b154a754724842c7eadcc23523a014cd9105135ab9cb7"
+
+[[files]]
 file = "kubejs/client_scripts/endrem.js"
 hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
