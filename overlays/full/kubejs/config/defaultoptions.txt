@@ -229,7 +229,7 @@ key_key.wands.wand_orientation:key.keyboard.x
 key_key.wands.wand_palette_mode:key.keyboard.p
 key_key.wands.wand_rotate:key.keyboard.r
 key_key.wands.wand_undo:key.keyboard.u
-key_key.whisper:key.keyboard.unknown
+key_key.whisper:key.keyboard.grave.accent
 key_ping.key.alert:key.keyboard.keypad.4
 key_ping.key.goto:key.keyboard.keypad.8
 key_ping.key.look:key.keyboard.keypad.6
