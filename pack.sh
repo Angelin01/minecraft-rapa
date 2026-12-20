@@ -14,6 +14,8 @@ usage: ${0##*/} <command>
                         configs) and dev
   dev [overlay...]      build overlays (default: full dev), serve it,
                         rebuild on changes
+  prism                 build the Prism instance zips (full, lite) into
+                        dist/prism/
   clean                 remove dist/
   pw <overlay> <args>   run packwiz inside an overlay ("lite" is the root)
   pw-all <args>         run packwiz in every overlay, then the root
@@ -186,6 +188,75 @@ build_server() {
     (cd dist/server && packwiz refresh)
 }
 
+pages_url=https://angelin01.github.io/minecraft-rapa
+bootstrap_url=https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+bootstrap_sha256=a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c
+
+fetch_bootstrap() {
+    local jar=dist/.cache/packwiz-installer-bootstrap.jar
+    mkdir -p dist/.cache
+    if echo "$bootstrap_sha256  $jar" | sha256sum -c --status 2>/dev/null; then
+        return
+    fi
+    curl -fsSL -o "$jar" "$bootstrap_url"
+    echo "$bootstrap_sha256  $jar" | sha256sum -c --quiet
+}
+
+pack_version() {
+    sed -n "s/^$1 = \"\(.*\)\"$/\1/p" pack.toml
+}
+
+# The rapa.java component makes Prism fetch Java 25 before the pre-launch runs.
+# Prism names the imported instance after the zip, not instance.cfg.
+build_prism() {
+    local variant=$1 zip=$2 max_memory=$3 dir
+    dir=dist/prism/$zip
+    mkdir -p "$dir/.minecraft" "$dir/patches"
+    cp dist/.cache/packwiz-installer-bootstrap.jar "$dir/.minecraft/"
+    cp assets/rapa.webp "$dir/"
+
+    cat >"$dir/instance.cfg" <<EOF
+[General]
+ConfigVersion=1.3
+InstanceType=OneSix
+name=$zip
+iconKey=rapa
+AutomaticJava=true
+OverrideJavaArgs=true
+JvmArgs=-XX:+UseZGC -XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication
+OverrideMemory=true
+MinMemAlloc=4096
+MaxMemAlloc=$max_memory
+OverrideCommands=true
+PreLaunchCommand=\\"\$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar -t 4 $pages_url/$variant/pack.toml
+EOF
+
+    cat >"$dir/mmc-pack.json" <<EOF
+{
+    "components": [
+        { "uid": "net.minecraft", "version": "$(pack_version minecraft)", "important": true },
+        { "uid": "net.neoforged", "version": "$(pack_version neoforge)" },
+        { "uid": "rapa.java", "cachedName": "Java 25", "cachedVersion": "1" }
+    ],
+    "formatVersion": 1
+}
+EOF
+
+    cat >"$dir/patches/rapa.java.json" <<EOF
+{
+    "formatVersion": 1,
+    "uid": "rapa.java",
+    "name": "Java 25",
+    "version": "1",
+    "compatibleJavaMajors": [25],
+    "compatibleJavaName": "java-runtime-epsilon"
+}
+EOF
+
+    (cd "$dir" && python3 -m zipfile -c "../$zip.zip" instance.cfg mmc-pack.json patches .minecraft rapa.webp)
+    rm -r "$dir"
+}
+
 cmd=${1:-empty}
 if [ $# -gt 0 ]; then
     shift
@@ -223,6 +294,13 @@ case "$cmd" in
         watchexec --ignore dist --ignore .git --ignore instance -- "$self" build "$@" &
         trap 'kill $serve $!' EXIT
         wait
+        ;;
+    prism)
+        lock_dist
+        fetch_bootstrap
+        rm -rf dist/prism
+        build_prism full "Minecraft RAPA" 8192
+        build_prism lite "Minecraft RAPA Lite" 6144
         ;;
     clean)
         lock_dist

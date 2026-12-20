@@ -39,6 +39,8 @@ jobs:
 
       - run: ./pack.sh build-all
 
+      - run: ./pack.sh prism
+
       - name: Collect variants
         run: |
           mkdir public
@@ -46,6 +48,7 @@ jobs:
             { echo pack.toml; echo index.toml; sed -n 's/^file = "\(.*\)"$/\1/p' "dist/$variant/index.toml"; } \
               | rsync -a --files-from=- "dist/$variant/" "public/$variant/"
           done
+          cp dist/prism/*.zip public/
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
