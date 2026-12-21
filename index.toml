@@ -205,6 +205,10 @@ file = "config/spectrum-startup.toml"
 hash = "75558bf6992bdb949fb0b9edf3df7ff4dd5c3dd32b465254a8c256ea279734ba"
 
 [[files]]
+file = "config/spyglass-improvements/settings.json"
+hash = "96eb7023031c8796ea4ff9e943ecd29b3bbd8e2ab396faaae51c74629b411127"
+
+[[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "f8d5de91ca48ec36bd7a6ee42ab2ee9498325775a6d07e80ad4ede9759b1709c"
 preserve = true
