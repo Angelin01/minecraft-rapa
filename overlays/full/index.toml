@@ -56,6 +56,10 @@ hash = "1b51589563dcf2fc6e839c2a039245680aa2ca44e682c80498ebaacdcb1d4e2b"
 preserve = true
 
 [[files]]
+file = "kubejs/client_scripts/living_horizon.js"
+hash = "d46921cf11aea3074d99f0d52762240904d1ba0810a385bc41e57859b409f5a7"
+
+[[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "a246e2759b9ede27f1216457a3f3ce58de2b1529f36357b4e04767c072f282cb"
 preserve = true
