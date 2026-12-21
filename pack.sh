@@ -58,31 +58,35 @@ pw_all_root_last() {
 }
 
 preserve_listed_files() {
-    local dir=$1
-    if apply_preserve_list "$dir/preserve.txt" "$dir/index.toml"; then
+    local dir=$1 before
+    before=$(cat "$dir/index.toml")
+    sync_preserve_flags "$dir/index.toml" "$dir/preserve.txt"
+    if [ "$before" != "$(cat "$dir/index.toml")" ]; then
         (cd "$dir" && packwiz refresh)
     fi
 }
 
-apply_preserve_list() {
-    local list=$1 index=$2 file changed=1
-    if [ ! -f "$list" ]; then
-        return 1
-    fi
-    while read -r file; do
-        if [ -z "$file" ]; then
+sync_preserve_flags() {
+    local index=$1 list file
+    shift
+    sed -i '/^preserve = true$/d' "$index"
+    for list in "$@"; do
+        if [ ! -f "$list" ]; then
             continue
         fi
-        if ! grep -qxF "file = \"$file\"" "$index"; then
-            echo "warning: $list lists $file, which $index doesn't have" >&2
-            continue
-        fi
-        if ! preserved_files "$index" | grep -qxF "\"$file\""; then
-            sed -i "s|^file = \"$file\"$|&\npreserve = true|" "$index"
-            changed=0
-        fi
-    done < "$list"
-    return $changed
+        while read -r file; do
+            if [ -z "$file" ]; then
+                continue
+            fi
+            if ! grep -qxF "file = \"$file\"" "$index"; then
+                echo "warning: $list lists $file, which $index doesn't have" >&2
+                continue
+            fi
+            if ! preserved_files "$index" | grep -qxF "\"$file\""; then
+                sed -i "s|^file = \"$file\"$|&\npreserve = true|" "$index"
+            fi
+        done < "$list"
+    done
 }
 
 add_resolving_deps_against_base() {
@@ -166,12 +170,12 @@ build() {
 }
 
 apply_preserve_lists() {
-    local index=$1 o
+    local index=$1 o lists=(preserve.txt)
     shift
-    apply_preserve_list preserve.txt "$index" || true
     for o in "$@"; do
-        apply_preserve_list "$(overlay_dir "$o")/preserve.txt" "$index" || true
+        lists+=("$(overlay_dir "$o")/preserve.txt")
     done
+    sync_preserve_flags "$index" "${lists[@]}"
 }
 
 preserved_files() {
