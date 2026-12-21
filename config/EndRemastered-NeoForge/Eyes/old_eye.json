@@ -1,7 +1,7 @@
 {
   "id": "old_eye",
   "rarity": "common",
-  "loot_to_inject_id": "kubejs:endrem/old_eye",
+  "loot_to_inject_id": "rapa:endrem/old_eye",
   "loot_tables_id": [
     "betterdeserttemples:chests/pharaoh_hidden"
   ]

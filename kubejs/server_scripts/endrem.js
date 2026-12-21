@@ -1,7 +1,7 @@
 const $VillagerProfession = Java.loadClass('net.minecraft.world.entity.npc.VillagerProfession');
 const $BasicItemListing = Java.loadClass('net.neoforged.neoforge.common.BasicItemListing');
 
-const RUMOR_TABLE = 'kubejs:endrem/rumor_book';
+const RUMOR_TABLE = 'rapa:endrem/rumor_book';
 
 const MAP_SEARCH_RADIUS = 300;
 const SEALED_TALE_WEIGHT = 3;

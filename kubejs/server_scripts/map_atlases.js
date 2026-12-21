@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
   ], {
     P: 'minecraft:paper',
     I: 'minecraft:ink_sac'
-  });
+  }).id('rapa:minecraft/map');
 });
 
 PlayerEvents.loggedIn(event => {

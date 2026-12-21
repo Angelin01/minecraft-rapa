@@ -60,16 +60,16 @@ ServerEvents.recipes(event => {
         ingredients: repeat({ item: crushed }, 7).concat([reagent]),
         results: [
           { id: ingot, count: ingots },
-          { id: 'kubejs:slag', chance: slagChance }
+          { id: 'rapa:slag', chance: slagChance }
         ],
         heat_requirement: heat
-      }).id(`kubejs:mixing/${metal}_ingots_${heat}`);
+      }).id(`rapa:mixing/${metal}_ingots_${heat}`);
     }
   }
 
   event.custom({
     type: 'create:splashing',
-    ingredients: [{ item: 'kubejs:slag' }],
+    ingredients: [{ item: 'rapa:slag' }],
     results: SLAG_WASHING.map(output => ({ id: output[0], count: output[1], chance: output[2] }))
-  }).id('kubejs:splashing/slag');
+  }).id('rapa:splashing/slag');
 });
