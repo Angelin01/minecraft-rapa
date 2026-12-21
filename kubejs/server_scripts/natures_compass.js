@@ -14,5 +14,5 @@ ServerEvents.recipes(event => {
     S: 'minecraft:snowball',
     C: 'minecraft:cactus',
     F: 'yungscavebiomes:frost_lily'
-  });
+  }).id('rapa:naturescompass/naturescompass');
 });

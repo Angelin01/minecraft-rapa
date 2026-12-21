@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
       W: 'minecraft:white_wool',
       C: cloud,
       R: '#c:rods/wooden'
-    });
+    }).id(`rapa:aeronautics/white_envelope_from_${cloud.split(':')[1]}`);
   }
 
   event.remove({ id: 'aeronautics:propeller_bearing' });
@@ -26,7 +26,7 @@ ServerEvents.recipes(event => {
     A: '#minecraft:wooden_slabs',
     Z: 'aether:zanite_gemstone',
     B: 'create:brass_casing'
-  });
+  }).id('rapa:aeronautics/propeller_bearing');
 
   event.remove({ id: 'aeronautics:gyroscopic_propeller_bearing' });
   event.shaped('aeronautics:gyroscopic_propeller_bearing', [
@@ -38,7 +38,7 @@ ServerEvents.recipes(event => {
     E: 'aether:enchanted_gravitite',
     G: 'simulated:gyroscopic_mechanism',
     B: 'create:brass_casing'
-  });
+  }).id('rapa:aeronautics/gyroscopic_propeller_bearing');
 
   event.remove({ id: 'aeronautics:smart_propeller' });
   event.shaped('aeronautics:smart_propeller', [
@@ -50,7 +50,7 @@ ServerEvents.recipes(event => {
     E: 'aether:enchanted_gravitite',
     G: 'simulated:gyroscopic_mechanism',
     B: 'create:brass_casing'
-  });
+  }).id('rapa:aeronautics/smart_propeller');
 
   event.remove({ id: 'simulated:altitude_sensor' });
   event.shaped('simulated:altitude_sensor', [
@@ -61,7 +61,7 @@ ServerEvents.recipes(event => {
     P: 'minecraft:paper',
     Z: 'aether:zanite_gemstone',
     A: 'create:andesite_casing'
-  });
+  }).id('rapa:simulated/altitude_sensor');
 
   event.remove({ id: 'simulated:gimbal_sensor' });
   event.shaped('simulated:gimbal_sensor', [
@@ -73,7 +73,7 @@ ServerEvents.recipes(event => {
     G: 'simulated:gyroscopic_mechanism',
     Z: 'aether:zanite_gemstone',
     B: 'create:brass_casing'
-  });
+  }).id('rapa:simulated/gimbal_sensor');
 
   event.remove({ id: 'simulated:navigation_table' });
   event.shaped('simulated:navigation_table', [
@@ -85,7 +85,7 @@ ServerEvents.recipes(event => {
     P: 'create:precision_mechanism',
     Z: 'aether:zanite_gemstone',
     B: 'create:brass_casing'
-  });
+  }).id('rapa:simulated/navigation_table');
 
   event.remove({ id: 'aeronautics:adjustable_burner' });
   event.shaped('aeronautics:adjustable_burner', [
@@ -97,12 +97,12 @@ ServerEvents.recipes(event => {
     H: 'create:empty_blaze_burner',
     A: 'create:andesite_alloy',
     R: '#c:dusts/redstone'
-  });
+  }).id('rapa:aeronautics/adjustable_burner');
 
   event.remove({ id: 'aeronautics:aviators_goggles' });
   event.shapeless('aeronautics:aviators_goggles', [
     '#c:leathers',
     'create:goggles',
     'aether:zanite_gemstone'
-  ]);
+  ]).id('rapa:aeronautics/aviators_goggles');
 });

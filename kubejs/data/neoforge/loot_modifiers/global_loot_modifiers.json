@@ -1,7 +1,7 @@
 {
   "replace": false,
   "entries": [
-    "kubejs:rumor_books_common",
-    "kubejs:rumor_books_library"
+    "rapa:rumor_books_common",
+    "rapa:rumor_books_library"
   ]
 }

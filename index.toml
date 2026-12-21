@@ -47,15 +47,15 @@ hash = "1249d8322568693f552dc08271969dd24a357f53368820bc620f49abdc22dcf0"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/nether_eye.json"
-hash = "9110bfcb931f9bf435c0e406ff9c4f62700555ac5283ce9131058d2afa23ed8d"
+hash = "d16c65807c1de1119f4d00e69cc8d2542cb08c41fd5a6854a826571d8ae84a94"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/old_eye.json"
-hash = "c874c9c16ab5eb793ab8e0385f826f832e33050f2155c617fe5557fa78ae9119"
+hash = "766a9fe8de0f27c18527c139d5f5d88c323214a6bc481c1f62c0584120dc9075"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/rogue_eye.json"
-hash = "a60c6e8ae4ddec04656e923ffd2800bb02108e75c5d658b478a7a501c794576b"
+hash = "3fdc216973f6dc8e6ce5dad071eb7ccd18733bdaae434640df9ec374e5f25112"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/undead_eye.json"
@@ -63,7 +63,7 @@ hash = "a9a571a279c7c20672d48aa7fb2546c461868cf1b80962e1367409f104c63ee8"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/witch_eye.json"
-hash = "f9f352e40cbeff3751ca222d4e4d896455d39ed5741773458224cf530508082b"
+hash = "51e519b376ec3c0645485f496766a93a439906fef547a20e194e15622204df33"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/wither_eye.json"
@@ -243,19 +243,15 @@ hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
 
 [[files]]
 file = "config/via_romana.json"
-hash = "9b85498087b20635692070b524b0a27e808c8fa9eaab304d1dd85d67af420683"
+hash = "52b05b2d8b8b31c9f5c1062c32a55afba95ebc35428371f1cfec537ce3d56e19"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
-file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "92628a1e2676911f2ec88dfabbb3b2c3dd63aa802ff3e6499428facfb4c25d77"
-
-[[files]]
 file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
-hash = "5e9801486df10c4db6860ee5efcb95a9693cc4fe6c5c7fa80a06da099fa51cab"
+hash = "5b5332ef3f3199c6fd4323036bde325926d8a05488b9e15431e90923ace4b5ef"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
@@ -284,6 +280,10 @@ hash = "bd56734ea236efdc771d92fc629b131b2add75ff2aa5eead74127ca66887e020"
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
 hash = "24ae806324a89086e21b154a754724842c7eadcc23523a014cd9105135ab9cb7"
+
+[[files]]
+file = "kubejs/assets/rapa/lang/en_us.json"
+hash = "3dc4bf7ef22b46cb13d6710c56bcbd13cc235c1d443847394bb9b90854ba7f31"
 
 [[files]]
 file = "kubejs/client_scripts/endrem.js"
@@ -327,34 +327,6 @@ file = "kubejs/data/endrem/loot_table/minecraft/entities/witch.json"
 hash = "e308749917df26a1701e13d354b02d89b3877630d6715ed3cc5179c8d2b405e5"
 
 [[files]]
-file = "kubejs/data/kubejs/loot_modifiers/rumor_books_common.json"
-hash = "cc3c2a873a71ac53617008700ec99ead2df3c69b557c23309283374e6d56b921"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_modifiers/rumor_books_library.json"
-hash = "19de84b662e71237e6e2e67b7104a749206d744e02984397afd3d77e01df1732"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_table/endrem/nether_eye.json"
-hash = "9c8ee09fac8fbc565142686eae655d78dfb52e5094f5fa388f28d6e8ae75b50f"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_table/endrem/old_eye.json"
-hash = "19bf0c06d61062fb24f8952bf6630bb43dfcbce6443535a31ea215985ba1e69e"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_table/endrem/rogue_eye.json"
-hash = "adde968ce23d7cebf60f7d90951c384c63e4905149be0e21bbb8dfe984582352"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_table/endrem/rumor_book.json"
-hash = "38c767718d5eebeb9cac4a8b90d29d14c9523d3fcb23cc3c26a0f832916551ab"
-
-[[files]]
-file = "kubejs/data/kubejs/loot_table/endrem/witch_eye.json"
-hash = "f6068c8561be2856e3be12008ad6b66fe957feee102bfcfa86c784c11a168b00"
-
-[[files]]
 file = "kubejs/data/larion/worldgen/density_function/overworld/temperature/sine.json"
 hash = "5f9495aff72b7c7a9ef5e2e09111eae869df4c5488389ecdc8d449e2b5a40839"
 
@@ -364,7 +336,35 @@ hash = "270223121f3630fa152f990c8f87b30718c51ad1631a89f411c3e6630b2f32c5"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "028e414221f51662fc6991b345ebaa21a48c854699688ef01fdcf2111f9a8921"
+hash = "c8cd8b66a17c15edbd917363d9061258dbb60a5bd3c5925bf0dbb11d00ef82ee"
+
+[[files]]
+file = "kubejs/data/rapa/loot_modifiers/rumor_books_common.json"
+hash = "8a7ab50587818f42a6c757c3dc28284ad22c16a7bc260eb06f627402ab3b4b1a"
+
+[[files]]
+file = "kubejs/data/rapa/loot_modifiers/rumor_books_library.json"
+hash = "3a1b026b2f0f542af1cb2ff64cfe56f07d7985b416f1d16396cb84ef2619fafe"
+
+[[files]]
+file = "kubejs/data/rapa/loot_table/endrem/nether_eye.json"
+hash = "9c8ee09fac8fbc565142686eae655d78dfb52e5094f5fa388f28d6e8ae75b50f"
+
+[[files]]
+file = "kubejs/data/rapa/loot_table/endrem/old_eye.json"
+hash = "19bf0c06d61062fb24f8952bf6630bb43dfcbce6443535a31ea215985ba1e69e"
+
+[[files]]
+file = "kubejs/data/rapa/loot_table/endrem/rogue_eye.json"
+hash = "adde968ce23d7cebf60f7d90951c384c63e4905149be0e21bbb8dfe984582352"
+
+[[files]]
+file = "kubejs/data/rapa/loot_table/endrem/rumor_book.json"
+hash = "38c767718d5eebeb9cac4a8b90d29d14c9523d3fcb23cc3c26a0f832916551ab"
+
+[[files]]
+file = "kubejs/data/rapa/loot_table/endrem/witch_eye.json"
+hash = "f6068c8561be2856e3be12008ad6b66fe957feee102bfcfa86c784c11a168b00"
 
 [[files]]
 file = "kubejs/data/skyvillages/worldgen/structure_set/skyvillage.json"
@@ -620,19 +620,19 @@ hash = "675b85a1ad5ef281acae217d48b5cfd51cd45486732f2d23c03ac1fff4471859"
 
 [[files]]
 file = "kubejs/server_scripts/aeronautics.js"
-hash = "5cb89ee48ccb33d7a69e97672a94c49942bd106891b0671769db5b0e8dfcf123"
+hash = "1f73bd9971cbc43c9b338fce89cf88876a484ee09ae0026c4a4b54cb7b7f0e75"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "613073886b49ae65a1eaed482be3e56b901fb380e119d787f232524b911689dc"
+hash = "77aa58df4997a0734a6de5176954aea1fddc273d3845247e56d205fa377e9c4b"
 
 [[files]]
 file = "kubejs/server_scripts/endrem.js"
-hash = "ad66ee002ecdf651c89fe4bc935420281b7e2ba44800a3d50dafe404e8e44a30"
+hash = "046ce01f219bc08d8cee3f18623e9008d69c0c8c5b88ab4536c21774f7114dd9"
 
 [[files]]
 file = "kubejs/server_scripts/explorers_compass.js"
-hash = "160faeeb13a4b56b62bd75e6a54ec6e67d1fbb2dfb78e78f8b6f9e542533109f"
+hash = "86447c0d040b8f29c606c71ea4299555e32a87c91c33a4b487f08b67d8c2331b"
 
 [[files]]
 file = "kubejs/server_scripts/lootjs.js"
@@ -640,11 +640,11 @@ hash = "f051a0b40c4885b4afcc71e4369107d244a4a20c9884f3b7279d88dea933001b"
 
 [[files]]
 file = "kubejs/server_scripts/map_atlases.js"
-hash = "af547883e00b09835eb3e4e11ec48c3038d08fb6caeb2befe5f40b6eac32564d"
+hash = "7a7874edf2d4dc3ff11b926ecc716188876b0c048874903f7e546bb4e493382a"
 
 [[files]]
 file = "kubejs/server_scripts/natures_compass.js"
-hash = "7675db600d9ccd2478e23baf77dadb5e34a87fa201fad60db3794da5cdc6f879"
+hash = "12946692c9cc62f8997d9282a17619dfa97907f6ff9f59854d11c6ca5365c9aa"
 
 [[files]]
 file = "kubejs/server_scripts/respawnable_pets.js"
@@ -656,11 +656,11 @@ hash = "9b752c0f835b0ff7fc450f9c7ca551c2c5468e665d67f4708acfbd2c24733963"
 
 [[files]]
 file = "kubejs/server_scripts/via_romana.js"
-hash = "ad559b919815d8941a3605ba9ac086a21a998d9684f1138c8519b262bc4f59e2"
+hash = "04e6898573517d238096d8632c7ad17f8b1d8d07d66eff95e7894b2e11ea4d89"
 
 [[files]]
 file = "kubejs/startup_scripts/create.js"
-hash = "ad5452d38dd060be29f89be0b603c6495332be84e76d2156bb0231a097b325d6"
+hash = "174f4b37e8eb9a50a376af3e745e4fb74fb81eaf05c8e6340df3556750c489da"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
