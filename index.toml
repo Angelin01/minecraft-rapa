@@ -242,16 +242,20 @@ file = "config/treephysics-common.toml"
 hash = "b317bd12bd67a5a8cbd21a6015fa4504c2a3ecb75bf0f2f22dd6fb5d473fd393"
 
 [[files]]
+file = "config/via_romana.json"
+hash = "9b85498087b20635692070b524b0a27e808c8fa9eaab304d1dd85d67af420683"
+
+[[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "c4c666a5dd8d9aaeb827620cb7c2999e49e96190bb3ac763fcc07074d7ff706b"
+hash = "92628a1e2676911f2ec88dfabbb3b2c3dd63aa802ff3e6499428facfb4c25d77"
 
 [[files]]
 file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
-hash = "6d535640241e49b0ddf21aa50bf36629c79b465fb07532f07edf9f1bf6f375c6"
+hash = "5e9801486df10c4db6860ee5efcb95a9693cc4fe6c5c7fa80a06da099fa51cab"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
@@ -649,6 +653,10 @@ hash = "3df49916f25020b7d68be593dc88359dceda0985f083ee7d5f6fded2ba43547c"
 [[files]]
 file = "kubejs/server_scripts/storage_drawers.js"
 hash = "9b752c0f835b0ff7fc450f9c7ca551c2c5468e665d67f4708acfbd2c24733963"
+
+[[files]]
+file = "kubejs/server_scripts/via_romana.js"
+hash = "ad559b919815d8941a3605ba9ac086a21a998d9684f1138c8519b262bc4f59e2"
 
 [[files]]
 file = "kubejs/startup_scripts/create.js"
