@@ -250,22 +250,6 @@ file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
-file = "dh-report/DistantHorizons.toml"
-hash = "8787dd9660b53d3562262d8a4d8af9aa9bf04a81355b26d6fbb591b7b2788b58"
-
-[[files]]
-file = "dh-report/dh-3.4.1-end.png"
-hash = "dedece4c351291472717ab7b02d1323fdaaacfaa5ff9ee15d1e1b8195374e379"
-
-[[files]]
-file = "dh-report/dh-3.5.0-end.png"
-hash = "61f56900c83e3fdf52448aedcea3d0f85781967cf65afcce3f1d99219156e062"
-
-[[files]]
-file = "dh-report/latest-3.5.0.log"
-hash = "69b92f990f2be7d84cd44cd6262a5b031c84f4696d7acac316925191e4bd0f91"
-
-[[files]]
 file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
 hash = "5b5332ef3f3199c6fd4323036bde325926d8a05488b9e15431e90923ace4b5ef"
 
@@ -307,7 +291,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "683830fc9e6f0eba86a4b458874f2fd5f0969dbae501ffd399589ccf6da26c4c"
+hash = "ca791dc1bf2adfeeacb0eb58f2f3076f09de2cc3ff0c2184d63ead292b415293"
 preserve = true
 
 [[files]]

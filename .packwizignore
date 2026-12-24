@@ -10,3 +10,4 @@ agent/
 *.disabled
 preserve.txt
 /assets/
+/tmp/

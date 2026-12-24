@@ -61,7 +61,7 @@ hash = "d46921cf11aea3074d99f0d52762240904d1ba0810a385bc41e57859b409f5a7"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "a246e2759b9ede27f1216457a3f3ce58de2b1529f36357b4e04767c072f282cb"
+hash = "515a1d269f31a0fa73c3c67c567048a9e1c04c993496476a44e05c8d454d09c6"
 preserve = true
 
 [[files]]

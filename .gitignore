@@ -6,3 +6,5 @@ instance
 .probe/
 jsconfig.json
 kubejs/package.json
+
+/tmp/

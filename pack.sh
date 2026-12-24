@@ -305,7 +305,7 @@ case "$cmd" in
         lock_dist
         fetch_bootstrap
         rm -rf dist/prism
-        build_prism full "Minecraft RAPA" 8192
+        build_prism full "Minecraft RAPA" 10240
         build_prism lite "Minecraft RAPA Lite" 6144
         ;;
     clean)
