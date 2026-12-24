@@ -715,7 +715,7 @@ _version = 6
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "CHUNKS_ONLY"
+		generatorPlan = "SURFACE_THEN_CHUNKS"
 		#
 		# How detailed should LODs be generated outside the vanilla render distance? 
 		# 

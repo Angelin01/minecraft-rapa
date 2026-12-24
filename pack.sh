@@ -182,12 +182,14 @@ preserved_files() {
     awk '/^\[\[files\]\]/ { file = "" } /^file = / { file = $3 } /^preserve = true/ { print file }' "$1"
 }
 
-# Servers aren't hand managed ever, so we ignore preserve
+# Servers just use the default for optionals, so we gotta manually manage it, and I made the mistake of making server
+# not a full overlay
 build_server() {
     mkdir -p dist/server
     find dist/server -mindepth 1 -delete
     cp -r dist/full/. dist/server/
     sed -i '/^preserve = true$/d' dist/server/index.toml
+    sed -i 's/^optional = true$/optional = false/' dist/server/mods/*.pw.toml
     sed -i -E 's/^(name = ".*) \(full\)"$/\1 (server)"/' dist/server/pack.toml
     (cd dist/server && packwiz refresh)
 }

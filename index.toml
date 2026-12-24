@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "bffa724870637169a48adec4ffef89811e51586f74c41c7cfc863689d8fd410c"
+hash = "5915acb4ec186b60d17eb19ea26cb2fb989fac574c66724fcf3fc8d7a9741dab"
 preserve = true
 
 [[files]]
@@ -799,7 +799,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
-hash = "3d6d8f9aa4d1c2ae0a1b65a4a7bbd0b118d64baee8c8f5d55298d40733301d79"
+hash = "a6c4653a474160505feb0a6b8b146b3b584fa8ad674a765c5bdcef151dd7e36f"
 metafile = true
 
 [[files]]
@@ -999,7 +999,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
