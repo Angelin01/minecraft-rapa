@@ -250,6 +250,22 @@ file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
 [[files]]
+file = "dh-report/DistantHorizons.toml"
+hash = "8787dd9660b53d3562262d8a4d8af9aa9bf04a81355b26d6fbb591b7b2788b58"
+
+[[files]]
+file = "dh-report/dh-3.4.1-end.png"
+hash = "dedece4c351291472717ab7b02d1323fdaaacfaa5ff9ee15d1e1b8195374e379"
+
+[[files]]
+file = "dh-report/dh-3.5.0-end.png"
+hash = "61f56900c83e3fdf52448aedcea3d0f85781967cf65afcce3f1d99219156e062"
+
+[[files]]
+file = "dh-report/latest-3.5.0.log"
+hash = "69b92f990f2be7d84cd44cd6262a5b031c84f4696d7acac316925191e4bd0f91"
+
+[[files]]
 file = "kubejs/assets/loadingscreentips/loading_tips/tips.json"
 hash = "5b5332ef3f3199c6fd4323036bde325926d8a05488b9e15431e90923ace4b5ef"
 
@@ -1583,11 +1599,6 @@ hash = "7ffe3d5a3b12fdc781031770dd9e137539f8b1b3a4676d556e9501befb6d89fc"
 metafile = true
 
 [[files]]
-file = "mods/shadered.pw.toml"
-hash = "83c5dd1a628979c523d2b6f0be3c6f34f3501e82f01d928c51d315babccf7c93"
-metafile = true
-
-[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "919deaa10fc414f61ffe85af18100cbd169e1535b6a822eddb18ed19b5cbacf2"
 metafile = true
@@ -1775,6 +1786,11 @@ metafile = true
 [[files]]
 file = "mods/tree-physics.pw.toml"
 hash = "0c084b716102bb33d1b14ebd707a732cd807ddebc135989ee12664b58e3ad7f8"
+metafile = true
+
+[[files]]
+file = "mods/true-ending.pw.toml"
+hash = "82de79eba0e38fae7960261499bb27270f5d62b7b90ba6ef46e74f5f7df5df5d"
 metafile = true
 
 [[files]]
