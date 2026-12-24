@@ -2,7 +2,7 @@ ao:false
 enableVsync:false
 entityShadows:false
 graphicsMode:0
-maxFps:80
+maxFps:260
 mipmapLevels:0
 renderClouds:"false"
 renderDistance:5
