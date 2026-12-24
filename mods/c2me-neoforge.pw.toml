@@ -4,8 +4,8 @@ side = "both"
 
 [option]
 optional = true
-default = true
-description = "Faster multithreaded world generation. Turn off to use Distant Horizons' rough generation in singleplayer"
+default = false
+description = "Multithreaded world generation, sorta unnecessary with DH's Rough Surface Generator"
 
 [download]
 url = "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar"
