@@ -288,7 +288,7 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "A mansion in the dark forest, full of illagers who speak with spells. Their evokers carry eyes of pure magic. Strike them down before their fangs strike you."
+                "A mansion in the dark forest, full of illagers who speak with spells. Somewhere in its endless rooms they keep their hoard, and in it, eyes of pure magic. Mind the fangs on the way in."
               ],
               "mode": "replace_all"
             }
@@ -441,6 +441,44 @@
               "function": "minecraft:set_written_book_pages",
               "pages": [
                 "The best farmers know a thing or two about the land. The truly masterful ones will trade an eye for a fortune in emeralds. A potato's eye, of all things."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "After the Raid",
+              "author": "Village Elder",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "When the last horn fell silent, the elder pressed something cold into my hand. An eye, dark as the banners they carried. Every village keeps one, he said, for whoever drives the raiders off."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "gone fishing",
+              "author": "Gus",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "sat on the same dock every morning for a month. fish, boots, more boots. then one day the line came up with an eye on the hook, staring right at me. never caught another one."
               ],
               "mode": "replace_all"
             }
