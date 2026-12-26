@@ -146,7 +146,7 @@ preserve = true
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "ad8bb3ac77b9f2a080cf5fe437f9352db0b657bac20273d09c3950b9eec40e23"
+hash = "d3e6b03b0413787ac3b84d0958423c5ae66d8a7797c076dbe80252a04cf1f0f9"
 
 [[files]]
 file = "config/reflowing.properties"
@@ -170,7 +170,7 @@ hash = "8b78446211892a582dfce93b4a9a6adee469ec8f743a335fa7185514bb492b52"
 
 [[files]]
 file = "config/shouldersurfing-client.toml"
-hash = "799d8b1f4809acf530bf4052a222319907edb61e07f0616e4a9739528be10cbe"
+hash = "6e5049215f77bd563f81e0179385fe380b5c9ca2696ce19ab15915af9f12b1e7"
 preserve = true
 
 [[files]]
