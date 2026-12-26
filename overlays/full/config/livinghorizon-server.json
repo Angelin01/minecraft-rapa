@@ -6,10 +6,10 @@
   "hideInvisible": true,
   "hiddenPlayers": [],
   "hiddenDimensions": [],
-  "shareOfflinePlayers": true,
-  "offlineInTabList": true,
+  "shareOfflinePlayers": false,
+  "offlineInTabList": false,
   "shareMobs": true,
   "seedMobs": true,
-  "seedMobRange": 512,
+  "seedMobRange": 256,
   "shareSeed": false
 }
