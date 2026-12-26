@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "649c11086b0524867897993a24fec0a0cb227170e05c4962acd2bf5613b1e5b3"
+hash = "2e3333ffbc29da65546b359781032dd57bb239045e3160ce2310d9ad2c58294d"
 preserve = true
 
 [[files]]
@@ -16,8 +16,12 @@ hash = "cb3ae019112a4b8b5e171604ce6f8a3cbf1990df5589b691443995b30ea58839"
 preserve = true
 
 [[files]]
+file = "config/livinghorizon-server.json"
+hash = "f650268ab4ded767d23bb163e4ebad7d95f034089073d4e547438c9468c76e4f"
+
+[[files]]
 file = "config/livinghorizon.json"
-hash = "8841ac91f21138c7cbb923a90045439c5964cedd06a6a80cb413f0321f1f5c15"
+hash = "7a826b09274752fa8d1851a07af6e2db5fee95ad155ac4b02b77b17c913fca10"
 preserve = true
 
 [[files]]
@@ -71,7 +75,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "143787d672247e51de787c6c4421ba0041b24c4bc08e05c3e92e235f0227e613"
+hash = "8a621868affbf9e51c357c81858741f97229da884a597f77df58b579c24299da"
 metafile = true
 
 [[files]]
@@ -81,12 +85,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "9e8cb0deae23d15b0c7ea414ac8f006f9fb4c2159b2ec0a2228fbfec9041b1c9"
+hash = "4498b2c2d55cb5e0f0a6aa4e7e97061f2bc4fbf61e93500413c9bc42a6941c64"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "18b6c0bb493c28a1fb8fdc947d0ecc07041dee63e999ba6696c6de52c179a233"
+hash = "f3e5d2779e230db13a7678eda512ae49d72e505f69edf0d710c0c5e05787be05"
 metafile = true
 
 [[files]]
@@ -96,12 +100,12 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "a7bfb8d1e170f33831fdb382978c89761a0b9439dc7746aeb5e987c7a8906e56"
+hash = "a894c233865927db75fdddee936ae80c9fa56da0fce7a07fe21ac92bd2c51252"
 metafile = true
 
 [[files]]
 file = "mods/living-horizon.pw.toml"
-hash = "670b6360a0aec6da6d0b34a38b7ec7bf660b213f749292bce068b5f9ad1a4420"
+hash = "8a822bed7c947c82d936af4c175b2d9643fc045f62e66438023f24fbc423e4ef"
 metafile = true
 
 [[files]]
@@ -111,7 +115,7 @@ metafile = true
 
 [[files]]
 file = "mods/shoulder-surfing-reloaded.pw.toml"
-hash = "6ef5a826012499a1f0865d4a34b2a432d08a4eea3f426a6d169bc113f846074e"
+hash = "9e4a7d7494b3ca14b890a6318504f5aa76e28c270f37697aeb0907cdfd4b0b36"
 metafile = true
 
 [[files]]

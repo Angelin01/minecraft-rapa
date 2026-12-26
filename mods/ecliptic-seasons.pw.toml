@@ -1,13 +1,13 @@
 name = "Ecliptic Seasons"
-filename = "EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
+filename = "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e8617446b332aff51b838478b654c42f7921a9cb"
+hash = "e079b762ec96a2e610962492990d0e81e6759ff4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9407381
+file-id = 10399774
 project-id = 1118306

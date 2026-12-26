@@ -1,8 +1,8 @@
 name = "Spectrum Compat"
-filename = "spectrumcompat-0.1.1.jar"
+filename = "spectrumcompat-0.1.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Angelin01/spectrumcompat/releases/download/v0.1.1-e0b4e3f/spectrumcompat-0.1.1.jar"
+url = "https://github.com/Angelin01/spectrumcompat/releases/download/v0.1.2-c34d9b6/spectrumcompat-0.1.2.jar"
 hash-format = "sha256"
-hash = "8d62ddc11f9af5b40ba7dece3e636c34566be70194c08b6f1eebe2803fce08cb"
+hash = "e78f1715538d14d839a171c644d83be11fb0456dec41d8efae0657ee0fdcb921"

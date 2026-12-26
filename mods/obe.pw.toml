@@ -1,13 +1,13 @@
 name = "Optimized Block Entities [OBE]"
-filename = "obe+1.21.1-neoforge-1.2.13.jar"
+filename = "obe+1.21.1-neoforge-1.3.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/AtOSAunf/versions/W0jhVSEw/obe%2B1.21.1-neoforge-1.2.13.jar"
+url = "https://cdn.modrinth.com/data/AtOSAunf/versions/SQhkv3Eb/obe%2B1.21.1-neoforge-1.3.4.jar"
 hash-format = "sha512"
-hash = "6d969eadc52ec100197dc737be337fceb44681eda557eabe8ddb4f1abc7eb768c5bdd431a7b5ac1284b5d3dcc3e57617860bf52081255f857fd6081640412651"
+hash = "121f19a8240170c72f30dfceaa50fd6aeba442a7e05baa2fa848fe463947c6a7c756d5fcb0427a7a196cfc0f49aeee420e1a81363914aafe34dae36cd51ac365"
 
 [update]
 [update.modrinth]
 mod-id = "AtOSAunf"
-version = "W0jhVSEw"
+version = "SQhkv3Eb"
