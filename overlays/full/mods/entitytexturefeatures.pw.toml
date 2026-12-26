@@ -1,18 +1,18 @@
 name = "[ETF] Entity Texture Features"
-filename = "entity_texture_features-7.2.7-1.21-neoforge.jar"
+filename = "entity_texture_features-7.2.11-1.21-neoforge.jar"
 side = "client"
 
-[option]
-optional = true
-default = true
-description = "Custom entity textures from resource packs, needed by Fresh Animations"
-
 [download]
-url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/1DVPB3a4/entity_texture_features-7.2.7-1.21-neoforge.jar"
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar"
 hash-format = "sha512"
-hash = "eca787ad7c15819f9cb14e29a3748b49d0d2a6af01e3a18295293ccacac636090bf71d6756ac640b81f5079f21814e306493f6b94be35e6b8cef198363ecb337"
+hash = "f9a1ca6d8116d3d201cfcb756f261ee844e57daab4306db6913b64be88c12bb0b0ed52b087caf0d47f04733351244d859627ee91f9cf1d225b41e03fe92b635c"
 
 [update]
 [update.modrinth]
 mod-id = "BVzZfTc1"
-version = "1DVPB3a4"
+version = "B3V6gc0V"
+
+[option]
+optional = true
+description = "Custom entity textures from resource packs, needed by Fresh Animations"
+default = true
