@@ -136,6 +136,10 @@ file = "config/modernfix-mixins.properties"
 hash = "09859b8746543525e34cb84b95863776de49ba44a1af76a944fc840dd11a0f0c"
 
 [[files]]
+file = "config/moonlight-client.toml"
+hash = "daf26f7bbb98c1c90f02ee71efd0e5290e10bbed14f440e104ce2479b4932049"
+
+[[files]]
 file = "config/nomansland-common.toml"
 hash = "83fe2cf001632fc9675171384bbef6a380a7821ffe69285438bf577e59695a4e"
 
