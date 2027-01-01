@@ -183,7 +183,7 @@ hash = "d2306c8d7eb561b8a0040740e4de5c2af4c22d7df4a666f33ff06ff8ef581d3e"
 
 [[files]]
 file = "config/simplebackups-common.toml"
-hash = "2747962bec3f1f45fa3ec95d334197ee1e3ffbae29dd5b3b04744f62bb38bd45"
+hash = "19eb9168ef1fb5f12ff0786fa0ae2970510ce1b091b17846c717b5cb2cf7a74b"
 
 [[files]]
 file = "config/smoothswapping.json"
