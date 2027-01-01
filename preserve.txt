@@ -17,3 +17,4 @@ config/keybindatlas/sets/Default.json
 config/keybindatlas/sets/Alternate.json
 config/keybindatlas-client.toml
 servers.dat
+config/voicechat/voicechat-client.properties
