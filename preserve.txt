@@ -1,7 +1,6 @@
 config/accessories.json5
 config/DistantHorizons.toml
 config/emixx/config.json
-config/loadingscreentips.json
 config/presencefootsteps/userconfig.json
 config/shouldersurfing-client.toml
 config/smoothswapping.json
