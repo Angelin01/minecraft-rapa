@@ -128,8 +128,7 @@ preserve = true
 
 [[files]]
 file = "config/loadingscreentips.json"
-hash = "2a0d9917bc516b301a9bfc38179769fea8253a42f23fb8d0d537de28c4f08229"
-preserve = true
+hash = "f86c0672b42c67ba404b56386882680ec451fbfabe572f1b414e48ec3a42a64a"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -258,6 +257,11 @@ file = "config/via_romana.json"
 hash = "52b05b2d8b8b31c9f5c1062c32a55afba95ebc35428371f1cfec537ce3d56e19"
 
 [[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "c1eba2b76ee546263e1c3215ffc74518fd4bca397f5644eea5c37976aeeffb6f"
+preserve = true
+
+[[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "521cf6e39d0677bb8d78ce001207b7e4ec3a71c8884d67dceec4db6076190654"
 
@@ -307,7 +311,7 @@ hash = "8f45b22e41f26e7653e4873946135904a11dc0a484ab7ab03346c4da43b41d56"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "ca791dc1bf2adfeeacb0eb58f2f3076f09de2cc3ff0c2184d63ead292b415293"
+hash = "b3ad049c75302d743aa37546f2ff2b464ab40e40249082972ed02c1bbda5051f"
 preserve = true
 
 [[files]]
@@ -1719,7 +1723,7 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "0f26e48abf2a75baed7c96ab5fd7a9fa2da3b8606dffd7cd00330aa58a6e2eb6"
+hash = "1060a4be9c065dc83a4944e483c0544f73bdab8f2e787b8c43add6c781740814"
 metafile = true
 
 [[files]]
