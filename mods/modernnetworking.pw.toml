@@ -1,6 +1,6 @@
 name = "Modern Networking"
 filename = "ModernNetworking-neoforge-2.0.1+1.21.1.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/yMou0v20/versions/OpsR4tnJ/ModernNetworking-neoforge-2.0.1%2B1.21.1.jar"
