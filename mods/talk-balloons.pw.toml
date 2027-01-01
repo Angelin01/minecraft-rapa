@@ -1,0 +1,13 @@
+name = "Talk Balloons"
+filename = "TalkBalloons-neoforge-1.6.7+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/l3tS9WUS/versions/QcgUWSQB/TalkBalloons-neoforge-1.6.7%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "a0d5b2a764e91e0eb2b5368c553deea88447491e851d85e7a4b8599972fa523aa5b86e594cf34557719aac056b068a9dd68c8037b56b055a92fce5386d6a5f69"
+
+[update]
+[update.modrinth]
+mod-id = "l3tS9WUS"
+version = "QcgUWSQB"
