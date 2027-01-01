@@ -1322,7 +1322,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "1ad967ea02105b90f0317bfb423821632feb186c09a6172c890c880b0c2ea313"
+hash = "ede4ddf920f11c015ec20cabcba01c93c536bc0f032dd5c810774af2f4829dbe"
 metafile = true
 
 [[files]]
@@ -1417,7 +1417,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernnetworking.pw.toml"
-hash = "1272c0034aa2a84ec47248952489ac959155b40f83051e45da125db73ec7b95e"
+hash = "d03bd41228478e18873d574620479c1863a86170a2b94d903a906ceb44713e93"
 metafile = true
 
 [[files]]
@@ -1772,7 +1772,7 @@ metafile = true
 
 [[files]]
 file = "mods/talk-balloons.pw.toml"
-hash = "a67f6123624d5aca82c65ebb8bb366ea7b6070bf6b609b7bc2cce79707453b5f"
+hash = "3bcd00cf8550fca82faebfd80d25f527c297022be016f8c1a7a14f5ac3989e4d"
 metafile = true
 
 [[files]]
