@@ -9,5 +9,5 @@
   "world_chat_format": "&8[&9W&8] &7%ftbteams:team%&r%luckperms:prefix%&r%player%&7:&r &e%message%",
   "no_players_nearby_text": "&fNo players nearby. Please use &e!<message> &ffor global chat.",
   "nickname_click_action": "/msg %player% ",
-  "chat_range": 100
+  "chat_range": 48
 }
