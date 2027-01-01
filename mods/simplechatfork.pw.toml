@@ -1,0 +1,13 @@
+name = "SimpleChat 2"
+filename = "simplechat-2.0.0-mc1.21.1-neoforge.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/O2DN3m2D/versions/lsLx7jBF/simplechat-2.0.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "2fd5b258726dba1eb52a8e75381b8275e9f5ebc0b03ae8f2ee96dc19f17ffd7e931739ef105070a8da2e2ddfba7ef155969e35dd61e7630f56e806ed13e55ce7"
+
+[update]
+[update.modrinth]
+mod-id = "O2DN3m2D"
+version = "lsLx7jBF"

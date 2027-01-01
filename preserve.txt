@@ -1,7 +1,6 @@
 config/accessories.json5
 config/DistantHorizons.toml
 config/emixx/config.json
-config/loadingscreentips.json
 config/presencefootsteps/userconfig.json
 config/shouldersurfing-client.toml
 config/smoothswapping.json
@@ -17,3 +16,4 @@ config/keybindatlas/sets/Default.json
 config/keybindatlas/sets/Alternate.json
 config/keybindatlas-client.toml
 servers.dat
+config/voicechat/voicechat-client.properties

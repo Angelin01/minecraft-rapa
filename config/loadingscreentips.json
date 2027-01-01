@@ -1,5 +1,5 @@
 {
-  "corner": "BOTTOM_LEFT",
+  "corner": "TOP_LEFT",
   "changeTime": 150.0,
   "serverLoadingTips": true
 }
