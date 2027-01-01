@@ -185,6 +185,10 @@ file = "config/simplebackups-common.toml"
 hash = "19eb9168ef1fb5f12ff0786fa0ae2970510ce1b091b17846c717b5cb2cf7a74b"
 
 [[files]]
+file = "config/simplechat.json"
+hash = "2a16e10f2840cfdea92084d12e9c3cf2605608158192b9d282f7af586228ac50"
+
+[[files]]
 file = "config/smoothswapping.json"
 hash = "f990f62a3f3fe1dfe1f9382218930bb725391313b557e4e660611912281586f2"
 preserve = true
@@ -1317,6 +1321,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "1ad967ea02105b90f0317bfb423821632feb186c09a6172c890c880b0c2ea313"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
@@ -1404,6 +1413,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
+metafile = true
+
+[[files]]
+file = "mods/modernnetworking.pw.toml"
+hash = "1272c0034aa2a84ec47248952489ac959155b40f83051e45da125db73ec7b95e"
 metafile = true
 
 [[files]]
@@ -1617,6 +1631,11 @@ hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
 
 [[files]]
+file = "mods/simplechatfork.pw.toml"
+hash = "8be19e64539e8d30ed70f79b1486cbb32a3a8d7b3668cf591739e12eaaef5522"
+metafile = true
+
+[[files]]
 file = "mods/singleplayer-jitter-fix.pw.toml"
 hash = "7b050866739ba4aa79b6f85ea1d213b7b16e20f5126c65debd951bba93c44cf7"
 metafile = true
@@ -1749,6 +1768,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "88f346f998dc60099d6f4ff1a719ddc2f26a9dfee5e8ec28892956263fb7e15e"
+metafile = true
+
+[[files]]
+file = "mods/talk-balloons.pw.toml"
+hash = "a67f6123624d5aca82c65ebb8bb366ea7b6070bf6b609b7bc2cce79707453b5f"
 metafile = true
 
 [[files]]
